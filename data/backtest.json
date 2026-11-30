@@ -1,9 +1,9 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-11-29T21:58:24.485Z",
+    "generatedAt": "2026-11-30T22:00:02.285Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-11-30",
+    "coverageEnd": "2026-12-01",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -65,9 +65,9 @@
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-11-29T21:58:24.485Z",
+    "generatedAt": "2026-11-30T22:00:02.285Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-11-30",
+    "coverageEnd": "2026-12-01",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -734,24 +734,24 @@
     "eastmoneyRowsAllYears": 1068,
     "migratedAliasesRemoved": 5,
     "inScopeCandidates": 984,
-    "staticFieldsReady": 982,
-    "staticFieldExclusions": 2,
-    "attemptedCandidates": 982,
-    "stockSeriesAvailable": 982,
+    "staticFieldsReady": 983,
+    "staticFieldExclusions": 1,
+    "attemptedCandidates": 983,
+    "stockSeriesAvailable": 983,
     "bondFiveBarsAvailable": 972,
     "validBacktests": 955,
     "marketDataAuditExclusions": 4,
-    "coreExclusions": 23,
+    "coreExclusions": 24,
     "totalPublishedExclusions": 29
   },
   "sourceUsage": {
     "stock": {
       "tencent-fqkline": 870,
-      "eastmoney-push2his-kline": 112
+      "eastmoney-push2his-kline": 113
     },
     "bond": {
       "tencent-fqkline": 980,
-      "missing": 2
+      "missing": 3
     }
   },
   "records": [
@@ -135489,7 +135489,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 24,
+          "barCount": 25,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -135743,7 +135743,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 19,
+          "barCount": 20,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -135870,7 +135870,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 20,
+          "barCount": 21,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -135997,7 +135997,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 16,
+          "barCount": 17,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136124,7 +136124,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 10,
+          "barCount": 11,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136251,7 +136251,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 12,
+          "barCount": 13,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136378,7 +136378,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 11,
+          "barCount": 12,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",

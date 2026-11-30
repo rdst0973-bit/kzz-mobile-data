@@ -1,9 +1,9 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-11-29T21:58:24.485Z",
+    "generatedAt": "2026-11-30T22:00:02.285Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-11-30",
+    "coverageEnd": "2026-12-01",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -69,21 +69,21 @@
     "eastmoneyRowsAllYears": 1068,
     "migratedAliasesRemoved": 5,
     "inScopeCandidates": 984,
-    "staticFieldsReady": 982,
-    "staticFieldExclusions": 2,
-    "attemptedCandidates": 982,
-    "stockSeriesAvailable": 982,
+    "staticFieldsReady": 983,
+    "staticFieldExclusions": 1,
+    "attemptedCandidates": 983,
+    "stockSeriesAvailable": 983,
     "bondFiveBarsAvailable": 972,
     "validBacktests": 955,
     "marketDataAuditExclusions": 4,
-    "coreExclusions": 23,
+    "coreExclusions": 24,
     "totalPublishedExclusions": 29
   },
   "reasonCounts": {
     "historical_st_limit_ambiguous": 3,
-    "incomplete_exit_window": 1,
+    "incomplete_exit_window": 2,
     "missing_bond_bar": 17,
-    "missing_listing_date": 2,
+    "missing_listing_date": 1,
     "missing_price_limit_reference": 1,
     "stock_buy_limit_up": 5
   },
@@ -174,32 +174,72 @@
       "exchange": "SH",
       "recordDate": "2026-11-13",
       "subscriptionDate": "2026-11-16",
-      "listingDate": null,
+      "listingDate": "2026-12-03",
       "entryYear": 2026,
-      "reason": "missing_listing_date",
+      "reason": "incomplete_exit_window",
       "detail": null,
-      "stage": "STATIC_FIELDS",
+      "stage": "BACKTEST_CORE",
       "sourceAudit": {
-        "verificationLevel": "official_cninfo_topic_plus_eastmoney_crosscheck",
-        "pdfVerified": false,
-        "sourceLinks": {
-          "cninfoAnnouncementSearch": "https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=111027",
-          "cninfoBondDisclosureHub": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Fipo%2Fbond",
-          "eastmoneyBondDetail": "https://data.eastmoney.com/kzz/detail/111027.html"
+        "staticFields": {
+          "sourcePresence": {
+            "cninfo": true,
+            "eastmoney": true
+          },
+          "verificationLevel": "official_cninfo_topic_plus_eastmoney_crosscheck",
+          "pdfVerified": false,
+          "sourceLinks": {
+            "cninfoAnnouncementSearch": "https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=111027",
+            "cninfoBondDisclosureHub": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Fipo%2Fbond",
+            "eastmoneyBondDetail": "https://data.eastmoney.com/kzz/detail/111027.html"
+          },
+          "fieldSources": {
+            "bondIdentity": "official_cninfo_topic",
+            "stockIdentity": "eastmoney_crosscheck",
+            "recordDate": "official_cninfo_topic+eastmoney_crosscheck",
+            "subscriptionDate": "official_cninfo_topic:F004D",
+            "listingDate": "eastmoney_crosscheck",
+            "allocationPerShare": "eastmoney_crosscheck:FIRST_PER_PREPLACING"
+          },
+          "announcementRecordDate": "2026-11-13",
+          "cninfoRecordDate": "2026-11-13",
+          "eastmoneyRecordDate": "2026-11-13",
+          "cninfoSubscriptionDate": "2026-11-16",
+          "eastmoneySubscriptionDate": "2026-11-16",
+          "corporateActionCheck": {
+            "source": "eastmoney-RPT_SHAREBONUS_DET",
+            "checkedDates": [
+              "2026-11-13",
+              "2026-11-16"
+            ],
+            "overlap": []
+          }
         },
-        "fieldSources": {
-          "bondIdentity": "official_cninfo_topic",
-          "stockIdentity": "eastmoney_crosscheck",
-          "recordDate": "official_cninfo_topic+eastmoney_crosscheck",
-          "subscriptionDate": "official_cninfo_topic:F004D",
-          "listingDate": "eastmoney_crosscheck",
-          "allocationPerShare": "eastmoney_crosscheck:FIRST_PER_PREPLACING"
+        "stockDaily": {
+          "adoptedSource": "eastmoney-push2his-kline",
+          "barCount": 15,
+          "filledDates": [],
+          "crossCheck": {
+            "status": "MATCH",
+            "comparedDates": 2,
+            "differences": []
+          },
+          "priceLimitAudit": {
+            "method": "previous raw close × historical board limit; rounded to CNY 0.01",
+            "limitations": []
+          }
         },
-        "announcementRecordDate": "2026-11-13",
-        "cninfoRecordDate": "2026-11-13",
-        "eastmoneyRecordDate": "2026-11-13",
-        "cninfoSubscriptionDate": "2026-11-16",
-        "eastmoneySubscriptionDate": "2026-11-16"
+        "bondDaily": {
+          "adoptedSource": null,
+          "barCount": 0,
+          "filledDates": [],
+          "crossCheck": {
+            "status": "SINGLE_SOURCE",
+            "comparedDates": 0,
+            "differences": []
+          },
+          "secondarySkippedReason": null
+        },
+        "fetchErrors": []
       }
     },
     {
@@ -2014,7 +2054,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 11,
+          "barCount": 12,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",

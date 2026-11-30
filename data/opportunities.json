@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-11-29T21:58:24.485Z",
-    "coverageEnd": "2026-11-30",
+    "generatedAt": "2026-11-30T22:00:02.285Z",
+    "coverageEnd": "2026-12-01",
     "recordDateFutureHorizonDays": 60,
     "recentTrackingLookbackDays": 60,
     "decisionRule": "T-1开盘前锁定是否参与；只使用T-2收盘及更早的公开数据，锁定后不因T-1盘中行情回改。",
@@ -14,10 +14,112 @@
     "actionable": 0,
     "tracking": 2,
     "byPhase": {
-      "awaiting_listing_date": 2
+      "listing_scheduled": 1,
+      "awaiting_listing_date": 1
     }
   },
   "opportunities": [
+    {
+      "bondCode": "111027",
+      "bondName": "百龙转债",
+      "stockCode": "605016",
+      "stockName": "百龙创园",
+      "exchange": "SH",
+      "stockBoard": "MAIN",
+      "entryYear": 2026,
+      "phase": "listing_scheduled",
+      "actionability": "track_only",
+      "recordDate": "2026-11-13",
+      "subscriptionDate": "2026-11-16",
+      "listingDate": "2026-12-03",
+      "decisionDeadline": "2026-11-13",
+      "decisionTiming": "T-1_open",
+      "decisionFactorCutoffDate": "2026-11-12",
+      "daysToRecordDate": -18,
+      "allocationPerShareRaw": "1.781",
+      "issuePriceFen": 10000,
+      "targetFaceFen": 60000,
+      "shares": 337,
+      "entitlementFaceFen": 60020,
+      "conditionalAllotment": true,
+      "issueScaleYi": 7.48149,
+      "initialTransferPriceRaw": "19.42",
+      "rating": "AA",
+      "referencePriceDate": "2026-11-12",
+      "referenceStockPriceFen": 1993,
+      "estimatedStockCashFen": 671641,
+      "priceIsFinal": true,
+      "factorAsOfDate": "2026-11-12",
+      "backtestDisposition": "incomplete_exit_window",
+      "observedBondSessions": 0,
+      "latestBondDate": null,
+      "latestBondCloseMilliYuan": null,
+      "runningHighMilliYuan": null,
+      "currentDrawdown": null,
+      "drawdownTriggerPriceMilliYuan": null,
+      "firstLimitDate": null,
+      "openConfirmDate": null,
+      "drawdownTriggerDate": null,
+      "strategyBState": "not_listed",
+      "sourceAudit": {
+        "staticFields": {
+          "sourcePresence": {
+            "cninfo": true,
+            "eastmoney": true
+          },
+          "verificationLevel": "official_cninfo_topic_plus_eastmoney_crosscheck",
+          "pdfVerified": false,
+          "sourceLinks": {
+            "cninfoAnnouncementSearch": "https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=111027",
+            "cninfoBondDisclosureHub": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Fipo%2Fbond",
+            "eastmoneyBondDetail": "https://data.eastmoney.com/kzz/detail/111027.html"
+          },
+          "fieldSources": {
+            "bondIdentity": "official_cninfo_topic",
+            "stockIdentity": "eastmoney_crosscheck",
+            "recordDate": "official_cninfo_topic+eastmoney_crosscheck",
+            "subscriptionDate": "official_cninfo_topic:F004D",
+            "listingDate": "eastmoney_crosscheck",
+            "allocationPerShare": "eastmoney_crosscheck:FIRST_PER_PREPLACING"
+          },
+          "announcementRecordDate": "2026-11-13",
+          "cninfoRecordDate": "2026-11-13",
+          "eastmoneyRecordDate": "2026-11-13",
+          "cninfoSubscriptionDate": "2026-11-16",
+          "eastmoneySubscriptionDate": "2026-11-16",
+          "corporateActionCheck": {
+            "source": "eastmoney-RPT_SHAREBONUS_DET",
+            "checkedDates": [
+              "2026-11-13",
+              "2026-11-16"
+            ],
+            "overlap": []
+          }
+        },
+        "stockDaily": {
+          "adoptedSource": "eastmoney-push2his-kline",
+          "barCount": 19,
+          "filledDates": [],
+          "crossCheck": {
+            "status": "MATCH",
+            "comparedDates": 1,
+            "differences": []
+          },
+          "referenceCutoff": "2026-11-12"
+        },
+        "bondDaily": {
+          "adoptedSource": null,
+          "barCount": 0,
+          "filledDates": [],
+          "crossCheck": {
+            "status": "SINGLE_SOURCE",
+            "comparedDates": 0,
+            "differences": []
+          }
+        },
+        "fetchErrors": []
+      }
+    },
     {
       "bondCode": "113712",
       "bondName": "圣晖转债",
@@ -34,7 +136,7 @@
       "decisionDeadline": "2026-11-20",
       "decisionTiming": "T-1_open",
       "decisionFactorCutoffDate": "2026-11-19",
-      "daysToRecordDate": -10,
+      "daysToRecordDate": -11,
       "allocationPerShareRaw": "5.5",
       "issuePriceFen": 10000,
       "targetFaceFen": 60000,
@@ -97,90 +199,6 @@
             "differences": []
           },
           "referenceCutoff": "2026-11-19"
-        },
-        "bondDaily": null,
-        "fetchErrors": []
-      }
-    },
-    {
-      "bondCode": "111027",
-      "bondName": "百龙转债",
-      "stockCode": "605016",
-      "stockName": "百龙创园",
-      "exchange": "SH",
-      "stockBoard": "MAIN",
-      "entryYear": 2026,
-      "phase": "awaiting_listing_date",
-      "actionability": "track_only",
-      "recordDate": "2026-11-13",
-      "subscriptionDate": "2026-11-16",
-      "listingDate": null,
-      "decisionDeadline": "2026-11-13",
-      "decisionTiming": "T-1_open",
-      "decisionFactorCutoffDate": "2026-11-12",
-      "daysToRecordDate": -17,
-      "allocationPerShareRaw": "1.781",
-      "issuePriceFen": 10000,
-      "targetFaceFen": 60000,
-      "shares": 337,
-      "entitlementFaceFen": 60020,
-      "conditionalAllotment": true,
-      "issueScaleYi": 7.48149,
-      "initialTransferPriceRaw": "19.42",
-      "rating": "AA",
-      "referencePriceDate": "2026-11-12",
-      "referenceStockPriceFen": 1993,
-      "estimatedStockCashFen": 671641,
-      "priceIsFinal": true,
-      "factorAsOfDate": "2026-11-12",
-      "backtestDisposition": "missing_listing_date",
-      "observedBondSessions": 0,
-      "latestBondDate": null,
-      "latestBondCloseMilliYuan": null,
-      "runningHighMilliYuan": null,
-      "currentDrawdown": null,
-      "drawdownTriggerPriceMilliYuan": null,
-      "firstLimitDate": null,
-      "openConfirmDate": null,
-      "drawdownTriggerDate": null,
-      "strategyBState": "not_listed",
-      "sourceAudit": {
-        "staticFields": {
-          "sourcePresence": {
-            "cninfo": true,
-            "eastmoney": true
-          },
-          "verificationLevel": "official_cninfo_topic_plus_eastmoney_crosscheck",
-          "pdfVerified": false,
-          "sourceLinks": {
-            "cninfoAnnouncementSearch": "https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=111027",
-            "cninfoBondDisclosureHub": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Fipo%2Fbond",
-            "eastmoneyBondDetail": "https://data.eastmoney.com/kzz/detail/111027.html"
-          },
-          "fieldSources": {
-            "bondIdentity": "official_cninfo_topic",
-            "stockIdentity": "eastmoney_crosscheck",
-            "recordDate": "official_cninfo_topic+eastmoney_crosscheck",
-            "subscriptionDate": "official_cninfo_topic:F004D",
-            "listingDate": "eastmoney_crosscheck",
-            "allocationPerShare": "eastmoney_crosscheck:FIRST_PER_PREPLACING"
-          },
-          "announcementRecordDate": "2026-11-13",
-          "cninfoRecordDate": "2026-11-13",
-          "eastmoneyRecordDate": "2026-11-13",
-          "cninfoSubscriptionDate": "2026-11-16",
-          "eastmoneySubscriptionDate": "2026-11-16"
-        },
-        "stockDaily": {
-          "adoptedSource": "eastmoney-push2his-kline",
-          "barCount": 19,
-          "filledDates": [],
-          "crossCheck": {
-            "status": "MATCH",
-            "comparedDates": 1,
-            "differences": []
-          },
-          "referenceCutoff": "2026-11-12"
         },
         "bondDaily": null,
         "fetchErrors": []
