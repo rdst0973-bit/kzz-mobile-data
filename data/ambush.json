@@ -1,9 +1,9 @@
 {
   "metadata": {
     "schemaVersion": "2.9.0",
-    "generatedAt": "2026-11-30T22:01:22.914Z",
+    "generatedAt": "2026-12-02T22:03:35.815Z",
     "coverageStart": "2006-01-01",
-    "coverageEnd": "2026-12-01",
+    "coverageEnd": "2026-12-03",
     "eventCoverageStart": "2007-06-27",
     "entryRule": "买入节点公告日后的首个交易日开盘买入正股",
     "exitRule": "最终发行公告节点使用公告后首个可卖交易日收盘卖出；其他比较节点仍使用公告后首个可卖交易日开盘；一字跌停无法在T-1前卖出则排除",
@@ -13,7 +13,14 @@
     "participationRule": "所有具有完整买卖节点和可验证成交窗口的候选等额参与，不做因子筛选",
     "grossOnly": true,
     "dailyApproximation": true,
-    "staleCacheFallbacks": [],
+    "staleCacheFallbacks": [
+      {
+        "key": "index-tencent-csi300-2026-20261203",
+        "fallbackKey": "index-eastmoney-csi300-2026-20261203",
+        "fetchedAt": "2026-12-02T22:02:43.071Z",
+        "error": "index-tencent-csi300-2026-20261203: HTTP 501"
+      }
+    ],
     "priceAdjustment": "收益率优先使用腾讯前复权价格；腾讯限流时使用东方财富前复权价格，并保留对应未复权成交近似价；买入用开盘、最终发行公告退出用下一交易日收盘",
     "benchmark": "沪深300",
     "validationStartYear": 2024,
@@ -271,8 +278,8 @@
     }
   ],
   "livePipeline": {
-    "asOfDate": "2026-12-01",
-    "sourceAsOfDate": "2026-12-01",
+    "asOfDate": "2026-12-03",
+    "sourceAsOfDate": "2026-12-03",
     "policy": {
       "entry": "注册生效公告后的首个交易日开盘买入；强市5000元、弱市2500元；弱市整手买入临时占款超过计划投入2倍则不参与",
       "exit": "最终发行公告后的首个可卖交易日收盘卖出",
@@ -282,10 +289,10 @@
       "timing": "盘前提醒使用公开时间与上一交易日已知因子预判；开盘后以实际开盘价确认价格上限、股数和临时占款。公告归属日与实际公开日不同时分别展示"
     },
     "counts": {
-      "sourceProjects": 535,
-      "beforeRegistration": 23,
-      "beforeIssueAnnouncement": 7,
-      "buyAlerts": 0,
+      "sourceProjects": 538,
+      "beforeRegistration": 25,
+      "beforeIssueAnnouncement": 8,
+      "buyAlerts": 1,
       "holding": 3,
       "sellAlerts": 0
     },
@@ -308,20 +315,12 @@
         "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004028",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1666,
-          "return5": 0.10992672,
-          "return20": 0.027127,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 1617,
+          "return5": 0.11671271,
+          "return20": -0.04882353,
           "aboveMa5": true,
           "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1545
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 1700
-            },
             {
               "date": "2026-11-05",
               "closeFen": 1688
@@ -393,2198 +392,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 1666
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 1608
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 1617
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1545,
-          "periodReturn": 0.07831715,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "601717",
-        "stockName": "中创智领",
-        "exchange": "SH",
-        "board": "沪市主板",
-        "auditId": "1001231",
-        "statusCode": "45",
-        "stageLabel": "提交注册",
-        "stageDate": "2026-11-10",
-        "acceptedDate": "2026-06-18",
-        "proposedScaleYi": 43.5,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001231&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1574,
-          "return5": -0.0106851,
-          "return20": 0.06207827,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1523
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 1550
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 1528
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 1520
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 1533
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 1530
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 1540
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 1522
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 1523
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 1575
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 1597
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 1618
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 1621
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 1612
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 1591
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 1558
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 1553
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 1547
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 1566
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 1574
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1523,
-          "periodReturn": 0.03348654,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "301379",
-        "stockName": "天山电子",
-        "exchange": "SZ",
-        "board": "创业板",
-        "auditId": "1004275",
-        "statusCode": "33",
-        "stageLabel": "已回复",
-        "stageDate": "2026-11-09",
-        "acceptedDate": "2026-03-10",
-        "proposedScaleYi": 6.9702,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "深交所再融资审核项目动态",
-        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004275",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1484,
-          "return5": 0.10334572,
-          "return20": 0.00202566,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1426
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 1507
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 1549
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 1496
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 1503
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 1553
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 1586
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 1561
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 1506
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 1433
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 1418
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 1417
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 1386
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 1287
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 1345
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 1357
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 1255
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 1246
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 1401
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 1484
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1426,
-          "periodReturn": 0.04067321,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "603565",
-        "stockName": "中谷物流",
-        "exchange": "SH",
-        "board": "沪市主板",
-        "auditId": "1001248",
-        "statusCode": "3",
-        "stageLabel": "已回复",
-        "stageDate": "2026-11-06",
-        "acceptedDate": "2026-07-02",
-        "proposedScaleYi": 30,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001248&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1255,
-          "return5": 0.00722311,
-          "return20": -0.02863777,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1283
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 1296
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 1267
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 1262
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 1245
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 1242
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 1238
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 1225
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 1208
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 1231
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 1242
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 1250
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 1264
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 1232
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 1246
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 1243
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 1204
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 1204
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 1220
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 1255
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1283,
-          "periodReturn": -0.02182385,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "688720",
-        "stockName": "艾森股份",
-        "exchange": "SH",
-        "board": "科创板",
-        "auditId": "1001300",
-        "statusCode": "3",
-        "stageLabel": "已回复",
-        "stageDate": "2026-10-16",
-        "acceptedDate": "2026-08-14",
-        "proposedScaleYi": 5.14,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001300&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 5155,
-          "return5": 0.1657621,
-          "return20": 0.18888376,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 4068
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 4503
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 4627
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 4499
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 4567
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 4733
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 4777
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 4700
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 4988
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 4619
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 4827
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 4690
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 4688
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 4258
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 4422
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 4650
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 4074
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 4006
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 4794
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 5155
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 4068,
-          "periodReturn": 0.26720747,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "688600",
-        "stockName": "皖仪科技",
-        "exchange": "SH",
-        "board": "科创板",
-        "auditId": "1001230",
-        "statusCode": "3",
-        "stageLabel": "已回复",
-        "stageDate": "2026-08-17",
-        "acceptedDate": "2026-06-04",
-        "proposedScaleYi": 3.75,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001230&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 2416,
-          "return5": 0.07857143,
-          "return20": -0.13093525,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 2540
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 2700
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 2715
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 2585
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 2585
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 2656
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 2848
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 2662
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 2561
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 2366
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 2325
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 2285
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 2256
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 2180
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 2240
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 2218
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 2040
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 1998
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 2291
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 2416
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 2540,
-          "periodReturn": -0.0488189,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "600577",
-        "stockName": "精达股份",
-        "exchange": "SH",
-        "board": "沪市主板",
-        "auditId": "1000927",
-        "statusCode": "3",
-        "stageLabel": "已回复",
-        "stageDate": "2025-08-12",
-        "acceptedDate": "2025-06-19",
-        "proposedScaleYi": 11.2622,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1000927&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 666,
-          "return5": 0.0455259,
-          "return20": -0.05128205,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 704
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 722
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 731
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 715
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 716
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 727
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 728
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 710
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 691
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 672
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 672
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 667
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 661
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 621
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 637
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 636
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 603
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 604
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 641
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 666
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 704,
-          "periodReturn": -0.05397727,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "600089",
-        "stockName": "特变电工",
-        "exchange": "SH",
-        "board": "沪市主板",
-        "auditId": "1001044",
-        "statusCode": "2",
-        "stageLabel": "已问询",
-        "stageDate": "2026-11-26",
-        "acceptedDate": "2025-09-26",
-        "proposedScaleYi": 80,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001044&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1877,
-          "return5": 0.03530061,
-          "return20": 0.07318468,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1800
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 1816
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 1851
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 1892
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 1868
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 1845
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 1832
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 1812
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 1799
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 1820
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 1799
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 1787
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 1796
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 1810
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 1813
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 1840
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 1835
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 1813
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 1864
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 1877
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1800,
-          "periodReturn": 0.04277778,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "300389",
-        "stockName": "艾比森",
-        "exchange": "SZ",
-        "board": "创业板",
-        "auditId": "1004639",
-        "statusCode": "30",
-        "stageLabel": "已问询",
-        "stageDate": "2026-11-08",
-        "acceptedDate": "2026-10-20",
-        "proposedScaleYi": 8.1,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "深交所再融资审核项目动态",
-        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004639",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1101,
-          "return5": 0.06171649,
-          "return20": -0.08857616,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1192
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 1222
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 1254
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 1211
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 1186
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 1234
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 1241
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 1214
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 1188
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 1165
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 1165
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 1141
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 1106
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 1048
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 1037
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 1033
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 995
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 995
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 1073
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 1101
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1192,
-          "periodReturn": -0.07634228,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "605020",
-        "stockName": "永和股份",
-        "exchange": "SH",
-        "board": "沪市主板",
-        "auditId": "1001289",
-        "statusCode": "2",
-        "stageLabel": "已问询",
-        "stageDate": "2026-11-06",
-        "acceptedDate": "2026-08-13",
-        "proposedScaleYi": 22,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001289&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 2719,
-          "return5": 0.05387597,
-          "return20": -0.01091306,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 2756
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 2850
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 2962
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 2831
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 2808
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 2905
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 2925
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 2828
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 2753
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 2703
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 2756
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 2758
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 2766
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 2525
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 2580
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 2565
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 2470
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 2470
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 2665
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 2719
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 2756,
-          "periodReturn": -0.01342525,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "301479",
-        "stockName": "弘景光电",
-        "exchange": "SZ",
-        "board": "创业板",
-        "auditId": "1004694",
-        "statusCode": "30",
-        "stageLabel": "已问询",
-        "stageDate": "2026-10-29",
-        "acceptedDate": "2026-10-14",
-        "proposedScaleYi": 6.3,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "深交所再融资审核项目动态",
-        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004694",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 4168,
-          "return5": 0.09684211,
-          "return20": -0.05035316,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 4205
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 4377
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 4545
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 4334
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 4415
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 4755
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 4768
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 4603
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 4521
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 4289
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 4378
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 4300
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 4121
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 3601
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 3800
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 3870
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 3572
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 3497
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 3920
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 4168
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 4205,
-          "periodReturn": -0.00879905,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "301585",
-        "stockName": "蓝宇股份",
-        "exchange": "SZ",
-        "board": "创业板",
-        "auditId": "1004648",
-        "statusCode": "30",
-        "stageLabel": "已问询",
-        "stageDate": "2026-10-28",
-        "acceptedDate": "2026-10-16",
-        "proposedScaleYi": 4.7309,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "深交所再融资审核项目动态",
-        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004648",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 2454,
-          "return5": 0.03675539,
-          "return20": -0.0503096,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 2478
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 2510
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 2519
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 2499
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 2492
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 2552
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 2694
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 2660
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 2638
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 2625
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 2540
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 2476
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 2416
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 2280
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 2367
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 2380
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 2312
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 2240
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 2373
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 2454
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 2478,
-          "periodReturn": -0.00968523,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "603499",
-        "stockName": "翔港科技",
-        "exchange": "SH",
-        "board": "沪市主板",
-        "auditId": "1001268",
-        "statusCode": "2",
-        "stageLabel": "已问询",
-        "stageDate": "2026-10-26",
-        "acceptedDate": "2026-08-25",
-        "proposedScaleYi": 4.7,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001268&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 953,
-          "return5": 0.03925845,
-          "return20": -0.13677536,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1074
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 1078
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 1099
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 1057
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 1041
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 1059
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 1068
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 1124
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 1043
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 993
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 981
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 970
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 953
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 888
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 917
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 912
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 856
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 844
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 909
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 953
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1074,
-          "periodReturn": -0.11266294,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "001389",
-        "stockName": "广合科技",
-        "exchange": "SZ",
-        "board": "深市主板",
-        "auditId": "1004683",
-        "statusCode": "30",
-        "stageLabel": "已问询",
-        "stageDate": "2026-10-26",
-        "acceptedDate": "2026-09-30",
-        "proposedScaleYi": 36,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "深交所再融资审核项目动态",
-        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004683",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 9785,
-          "return5": 0.18577315,
-          "return20": 0.09562199,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 8203
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 9023
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 8990
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 8481
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 8680
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 9200
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 9835
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 9939
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 9161
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 8281
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 7940
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 8390
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 8197
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 7726
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 8252
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 8250
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 7950
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 8237
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 9061
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 9785
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 8203,
-          "periodReturn": 0.19285627,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "002978",
-        "stockName": "安宁股份",
-        "exchange": "SZ",
-        "board": "深市主板",
-        "auditId": "1004647",
-        "statusCode": "30",
-        "stageLabel": "已问询",
-        "stageDate": "2026-10-22",
-        "acceptedDate": "2026-09-30",
-        "proposedScaleYi": 25,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "深交所再融资审核项目动态",
-        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004647",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 2198,
-          "return5": 0.01524249,
-          "return20": -0.06943268,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 2394
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 2425
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 2441
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 2427
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 2500
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 2538
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 2477
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 2402
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 2339
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 2309
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 2308
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 2263
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 2230
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 2151
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 2165
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 2134
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 2090
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 2088
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 2180
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 2198
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 2394,
-          "periodReturn": -0.08187135,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "688261",
-        "stockName": "东微半导",
-        "exchange": "SH",
-        "board": "科创板",
-        "auditId": "1001364",
-        "statusCode": "2",
-        "stageLabel": "已问询",
-        "stageDate": "2026-10-16",
-        "acceptedDate": "2026-10-09",
-        "proposedScaleYi": 14.3588,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001364&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 5498,
-          "return5": 0.11816148,
-          "return20": 0.05345852,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 4920
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 5510
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 5615
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 5397
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 5367
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 5533
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 5692
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 5600
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 5412
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 5050
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 5084
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 5094
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 5100
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 4709
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 4917
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 4990
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 4491
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 4420
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 5140
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 5498
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 4920,
-          "periodReturn": 0.11747967,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "603166",
-        "stockName": "福达股份",
-        "exchange": "SH",
-        "board": "沪市主板",
-        "auditId": "1001337",
-        "statusCode": "2",
-        "stageLabel": "已问询",
-        "stageDate": "2026-10-16",
-        "acceptedDate": "2026-10-08",
-        "proposedScaleYi": 10,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "上交所再融资审核项目动态",
-        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001337&bussinesType=6",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1160,
-          "return5": 0.18126273,
-          "return20": 0.12950341,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1005
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 1028
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 1058
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 1030
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 1029
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 1070
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 1131
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 1076
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 1184
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 1129
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 1020
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 988
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 953
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 893
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 982
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 1058
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 965
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 1062
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 1120
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 1160
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1005,
-          "periodReturn": 0.15422886,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "301092",
-        "stockName": "争光股份",
-        "exchange": "SZ",
-        "board": "创业板",
-        "auditId": "1004624",
-        "statusCode": "30",
-        "stageLabel": "已问询",
-        "stageDate": "2026-09-23",
-        "acceptedDate": "2026-09-04",
-        "proposedScaleYi": 6.1655,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "深交所再融资审核项目动态",
-        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004624",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 3788,
-          "return5": 0.09543088,
-          "return20": -0.06237624,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 3928
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 4154
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 4232
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 4079
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 4167
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 4228
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 4294
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 4114
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 3906
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 3818
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 3838
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 3849
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 3620
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 3304
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 3458
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 3553
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 3551
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 3427
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 3675
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 3788
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 3928,
-          "periodReturn": -0.03564155,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "300739",
-        "stockName": "明阳电路",
-        "exchange": "SZ",
-        "board": "创业板",
-        "auditId": "1004550",
-        "statusCode": "30",
-        "stageLabel": "已问询",
-        "stageDate": "2026-08-27",
-        "acceptedDate": "2026-08-11",
-        "proposedScaleYi": 12,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "深交所再融资审核项目动态",
-        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004550",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 2218,
-          "return5": 0.06788637,
-          "return20": -0.04065744,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 2600
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 2535
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 2411
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 2194
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 2241
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 2292
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 2385
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 2296
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 2144
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 2003
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 1961
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 1969
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 1928
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 1940
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 2077
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 2000
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 1867
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 1935
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 2140
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 2218
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 2600,
-          "periodReturn": -0.14692308,
-          "entryAssessment": null
-        },
-        "recentTrendError": null,
-        "entryAssessment": null
-      },
-      {
-        "stockCode": "300893",
-        "stockName": "松原安全",
-        "exchange": "SZ",
-        "board": "创业板",
-        "auditId": "1004426",
-        "statusCode": "30",
-        "stageLabel": "已问询",
-        "stageDate": "2026-07-02",
-        "acceptedDate": "2026-06-11",
-        "proposedScaleYi": 10.55,
-        "registered": false,
-        "paused": false,
-        "terminal": false,
-        "sourceName": "深交所再融资审核项目动态",
-        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004426",
-        "registrationDisclosure": null,
-        "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1822,
-          "return5": 0.08130564,
-          "return20": 0.21791444,
-          "aboveMa5": true,
-          "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1505
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 1544
-            },
-            {
-              "date": "2026-11-05",
-              "closeFen": 1549
-            },
-            {
-              "date": "2026-11-06",
-              "closeFen": 1490
-            },
-            {
-              "date": "2026-11-09",
-              "closeFen": 1580
-            },
-            {
-              "date": "2026-11-10",
-              "closeFen": 1588
-            },
-            {
-              "date": "2026-11-11",
-              "closeFen": 1586
-            },
-            {
-              "date": "2026-11-12",
-              "closeFen": 1516
-            },
-            {
-              "date": "2026-11-13",
-              "closeFen": 1488
-            },
-            {
-              "date": "2026-11-16",
-              "closeFen": 1475
-            },
-            {
-              "date": "2026-11-17",
-              "closeFen": 1545
-            },
-            {
-              "date": "2026-11-18",
-              "closeFen": 1505
-            },
-            {
-              "date": "2026-11-19",
-              "closeFen": 1609
-            },
-            {
-              "date": "2026-11-20",
-              "closeFen": 1581
-            },
-            {
-              "date": "2026-11-23",
-              "closeFen": 1685
-            },
-            {
-              "date": "2026-11-24",
-              "closeFen": 1645
-            },
-            {
-              "date": "2026-11-25",
-              "closeFen": 1740
-            },
-            {
-              "date": "2026-11-26",
-              "closeFen": 1723
-            },
-            {
-              "date": "2026-11-27",
-              "closeFen": 1795
-            },
-            {
-              "date": "2026-11-30",
-              "closeFen": 1822
-            }
-          ],
-          "sourceName": "腾讯证券日K",
-          "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1505,
-          "periodReturn": 0.21063123,
+          "startDate": "2026-11-05",
+          "startPriceFen": 1688,
+          "periodReturn": -0.04206161,
           "entryAssessment": null
         },
         "recentTrendError": null,
@@ -2596,9 +418,9 @@
         "exchange": "SZ",
         "board": "深市主板",
         "auditId": "1004401",
-        "statusCode": "30",
-        "stageLabel": "已问询",
-        "stageDate": "2026-06-25",
+        "statusCode": "33",
+        "stageLabel": "已回复",
+        "stageDate": "2026-12-02",
         "acceptedDate": "2026-06-05",
         "proposedScaleYi": 12,
         "registered": false,
@@ -2608,20 +430,12 @@
         "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004401",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 3368,
-          "return5": 0.04824152,
-          "return20": 0.03471582,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 3448,
+          "return5": 0.09984051,
+          "return20": 0.02405702,
           "aboveMa5": true,
           "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 3281
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 3367
-            },
             {
               "date": "2026-11-05",
               "closeFen": 3360
@@ -2693,13 +507,2436 @@
             {
               "date": "2026-11-30",
               "closeFen": 3368
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 3470
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 3448
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 3281,
-          "periodReturn": 0.02651631,
+          "startDate": "2026-11-05",
+          "startPriceFen": 3360,
+          "periodReturn": 0.02619048,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "301379",
+        "stockName": "天山电子",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004275",
+        "statusCode": "33",
+        "stageLabel": "已回复",
+        "stageDate": "2026-11-09",
+        "acceptedDate": "2026-03-10",
+        "proposedScaleYi": 6.9702,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004275",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 1480,
+          "return5": 0.17928287,
+          "return20": -0.01791639,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 1549
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 1496
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 1503
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 1553
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 1586
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 1561
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 1506
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 1433
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 1418
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 1417
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 1386
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 1287
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 1345
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 1357
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 1255
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 1246
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 1401
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 1484
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 1446
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 1480
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 1549,
+          "periodReturn": -0.04454487,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "603565",
+        "stockName": "中谷物流",
+        "exchange": "SH",
+        "board": "沪市主板",
+        "auditId": "1001248",
+        "statusCode": "3",
+        "stageLabel": "已回复",
+        "stageDate": "2026-11-06",
+        "acceptedDate": "2026-07-02",
+        "proposedScaleYi": 30,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001248&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 1266,
+          "return5": 0.05149502,
+          "return20": -0.02314815,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 1267
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 1262
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 1245
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 1242
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 1238
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 1225
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 1208
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 1231
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 1242
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 1250
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 1264
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 1232
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 1246
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 1243
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 1204
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 1204
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 1220
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 1255
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 1276
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 1266
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 1267,
+          "periodReturn": -0.00078927,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "688720",
+        "stockName": "艾森股份",
+        "exchange": "SH",
+        "board": "科创板",
+        "auditId": "1001300",
+        "statusCode": "3",
+        "stageLabel": "已回复",
+        "stageDate": "2026-10-16",
+        "acceptedDate": "2026-08-14",
+        "proposedScaleYi": 5.14,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001300&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 5146,
+          "return5": 0.26313206,
+          "return20": 0.14279369,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 4627
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 4499
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 4567
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 4733
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 4777
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 4700
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 4988
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 4619
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 4827
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 4690
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 4688
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 4258
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 4422
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 4650
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 4074
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 4006
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 4794
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 5155
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 5053
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 5146
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 4627,
+          "periodReturn": 0.11216771,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "688600",
+        "stockName": "皖仪科技",
+        "exchange": "SH",
+        "board": "科创板",
+        "auditId": "1001230",
+        "statusCode": "3",
+        "stageLabel": "已回复",
+        "stageDate": "2026-08-17",
+        "acceptedDate": "2026-06-04",
+        "proposedScaleYi": 3.75,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001230&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 2490,
+          "return5": 0.22058824,
+          "return20": -0.07777778,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 2715
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 2585
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 2585
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 2656
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 2848
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 2662
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 2561
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 2366
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 2325
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 2285
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 2256
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 2180
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 2240
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 2218
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 2040
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 1998
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 2291
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 2416
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 2404
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 2490
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 2715,
+          "periodReturn": -0.08287293,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "600577",
+        "stockName": "精达股份",
+        "exchange": "SH",
+        "board": "沪市主板",
+        "auditId": "1000927",
+        "statusCode": "3",
+        "stageLabel": "已回复",
+        "stageDate": "2025-08-12",
+        "acceptedDate": "2025-06-19",
+        "proposedScaleYi": 11.2622,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1000927&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 664,
+          "return5": 0.10116086,
+          "return20": -0.08033241,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 731
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 715
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 716
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 727
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 728
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 710
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 691
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 672
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 672
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 667
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 661
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 621
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 637
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 636
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 603
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 604
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 641
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 666
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 656
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 664
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 731,
+          "periodReturn": -0.09165527,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "605020",
+        "stockName": "永和股份",
+        "exchange": "SH",
+        "board": "沪市主板",
+        "auditId": "1001289",
+        "statusCode": "2",
+        "stageLabel": "已问询",
+        "stageDate": "2026-12-01",
+        "acceptedDate": "2026-08-13",
+        "proposedScaleYi": 22,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001289&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 2800,
+          "return5": 0.13360324,
+          "return20": -0.01754386,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 2962
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 2831
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 2808
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 2905
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 2925
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 2828
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 2753
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 2703
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 2756
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 2758
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 2766
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 2525
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 2580
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 2565
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 2470
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 2470
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 2665
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 2719
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 2700
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 2800
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 2962,
+          "periodReturn": -0.05469278,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "600089",
+        "stockName": "特变电工",
+        "exchange": "SH",
+        "board": "沪市主板",
+        "auditId": "1001044",
+        "statusCode": "2",
+        "stageLabel": "已问询",
+        "stageDate": "2026-11-26",
+        "acceptedDate": "2025-09-26",
+        "proposedScaleYi": 80,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001044&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 1827,
+          "return5": -0.00435967,
+          "return20": 0.00605727,
+          "aboveMa5": false,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 1851
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 1892
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 1868
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 1845
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 1832
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 1812
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 1799
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 1820
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 1799
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 1787
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 1796
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 1810
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 1813
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 1840
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 1835
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 1813
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 1864
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 1877
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 1845
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 1827
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 1851,
+          "periodReturn": -0.01296596,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "300389",
+        "stockName": "艾比森",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004639",
+        "statusCode": "30",
+        "stageLabel": "已问询",
+        "stageDate": "2026-11-08",
+        "acceptedDate": "2026-10-20",
+        "proposedScaleYi": 8.1,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004639",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 1118,
+          "return5": 0.12361809,
+          "return20": -0.08510638,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 1254
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 1211
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 1186
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 1234
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 1241
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 1214
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 1188
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 1165
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 1165
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 1141
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 1106
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 1048
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 1037
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 1033
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 995
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 995
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 1073
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 1101
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 1084
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 1118
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 1254,
+          "periodReturn": -0.10845295,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "301479",
+        "stockName": "弘景光电",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004694",
+        "statusCode": "30",
+        "stageLabel": "已问询",
+        "stageDate": "2026-10-29",
+        "acceptedDate": "2026-10-14",
+        "proposedScaleYi": 6.3,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004694",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 4069,
+          "return5": 0.13913774,
+          "return20": -0.07036783,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 4545
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 4334
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 4415
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 4755
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 4768
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 4603
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 4521
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 4289
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 4378
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 4300
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 4121
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 3601
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 3800
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 3870
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 3572
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 3497
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 3920
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 4168
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 4011
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 4069
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 4545,
+          "periodReturn": -0.10473047,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "301585",
+        "stockName": "蓝宇股份",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004648",
+        "statusCode": "30",
+        "stageLabel": "已问询",
+        "stageDate": "2026-10-28",
+        "acceptedDate": "2026-10-16",
+        "proposedScaleYi": 4.7309,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004648",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 2456,
+          "return5": 0.06228374,
+          "return20": -0.02151394,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 2519
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 2499
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 2492
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 2552
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 2694
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 2660
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 2638
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 2625
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 2540
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 2476
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 2416
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 2280
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 2367
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 2380
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 2312
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 2240
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 2373
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 2454
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 2449
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 2456
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 2519,
+          "periodReturn": -0.02500992,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "603499",
+        "stockName": "翔港科技",
+        "exchange": "SH",
+        "board": "沪市主板",
+        "auditId": "1001268",
+        "statusCode": "2",
+        "stageLabel": "已问询",
+        "stageDate": "2026-10-26",
+        "acceptedDate": "2026-08-25",
+        "proposedScaleYi": 4.7,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001268&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 951,
+          "return5": 0.11098131,
+          "return20": -0.11781076,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 1099
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 1057
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 1041
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 1059
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 1068
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 1124
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 1043
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 993
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 981
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 970
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 953
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 888
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 917
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 912
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 856
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 844
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 909
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 953
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 938
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 951
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 1099,
+          "periodReturn": -0.13466788,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "001389",
+        "stockName": "广合科技",
+        "exchange": "SZ",
+        "board": "深市主板",
+        "auditId": "1004683",
+        "statusCode": "30",
+        "stageLabel": "已问询",
+        "stageDate": "2026-10-26",
+        "acceptedDate": "2026-09-30",
+        "proposedScaleYi": 36,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004683",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 9939,
+          "return5": 0.25018868,
+          "return20": 0.10151834,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 8990
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 8481
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 8680
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 9200
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 9835
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 9939
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 9161
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 8281
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 7940
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 8390
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 8197
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 7726
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 8252
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 8250
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 7950
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 8237
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 9061
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 9785
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 9570
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 9939
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 8990,
+          "periodReturn": 0.10556174,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "002978",
+        "stockName": "安宁股份",
+        "exchange": "SZ",
+        "board": "深市主板",
+        "auditId": "1004647",
+        "statusCode": "30",
+        "stageLabel": "已问询",
+        "stageDate": "2026-10-22",
+        "acceptedDate": "2026-09-30",
+        "proposedScaleYi": 25,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004647",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 2201,
+          "return5": 0.05311005,
+          "return20": -0.09237113,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 2441
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 2427
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 2500
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 2538
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 2477
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 2402
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 2339
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 2309
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 2308
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 2263
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 2230
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 2151
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 2165
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 2134
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 2090
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 2088
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 2180
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 2198
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 2215
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 2201
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 2441,
+          "periodReturn": -0.09832036,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "688261",
+        "stockName": "东微半导",
+        "exchange": "SH",
+        "board": "科创板",
+        "auditId": "1001364",
+        "statusCode": "2",
+        "stageLabel": "已问询",
+        "stageDate": "2026-10-16",
+        "acceptedDate": "2026-10-09",
+        "proposedScaleYi": 14.3588,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001364&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 5430,
+          "return5": 0.20908484,
+          "return20": -0.01451906,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 5615
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 5397
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 5367
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 5533
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 5692
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 5600
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 5412
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 5050
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 5084
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 5094
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 5100
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 4709
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 4917
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 4990
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 4491
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 4420
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 5140
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 5498
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 5326
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 5430
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 5615,
+          "periodReturn": -0.03294746,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "603166",
+        "stockName": "福达股份",
+        "exchange": "SH",
+        "board": "沪市主板",
+        "auditId": "1001337",
+        "statusCode": "2",
+        "stageLabel": "已问询",
+        "stageDate": "2026-10-16",
+        "acceptedDate": "2026-10-08",
+        "proposedScaleYi": 10,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001337&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 1133,
+          "return5": 0.17409326,
+          "return20": 0.10214008,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 1058
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 1030
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 1029
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 1070
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 1131
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 1076
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 1184
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 1129
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 1020
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 988
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 953
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 893
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 982
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 1058
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 965
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 1062
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 1120
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 1160
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 1119
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 1133
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 1058,
+          "periodReturn": 0.07088847,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "301092",
+        "stockName": "争光股份",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004624",
+        "statusCode": "30",
+        "stageLabel": "已问询",
+        "stageDate": "2026-09-23",
+        "acceptedDate": "2026-09-04",
+        "proposedScaleYi": 6.1655,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004624",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 4272,
+          "return5": 0.2030414,
+          "return20": 0.02840636,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 4232
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 4079
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 4167
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 4228
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 4294
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 4114
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 3906
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 3818
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 3838
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 3849
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 3620
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 3304
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 3458
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 3553
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 3551
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 3427
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 3675
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 3788
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 4068
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 4272
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 4232,
+          "periodReturn": 0.0094518,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "300739",
+        "stockName": "明阳电路",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004550",
+        "statusCode": "30",
+        "stageLabel": "已问询",
+        "stageDate": "2026-08-27",
+        "acceptedDate": "2026-08-11",
+        "proposedScaleYi": 12,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004550",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 2244,
+          "return5": 0.20192823,
+          "return20": -0.1147929,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 2411
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 2194
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 2241
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 2292
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 2385
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 2296
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 2144
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 2003
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 1961
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 1969
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 1928
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 1940
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 2077
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 2000
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 1867
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 1935
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 2140
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 2218
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 2225
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 2244
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 2411,
+          "periodReturn": -0.06926586,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "300893",
+        "stockName": "松原安全",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004426",
+        "statusCode": "30",
+        "stageLabel": "已问询",
+        "stageDate": "2026-07-02",
+        "acceptedDate": "2026-06-11",
+        "proposedScaleYi": 10.55,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004426",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 1668,
+          "return5": -0.04137931,
+          "return20": 0.08031088,
+          "aboveMa5": false,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 1549
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 1490
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 1580
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 1588
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 1586
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 1516
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 1488
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 1475
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 1545
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 1505
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 1609
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 1581
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 1685
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 1645
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 1740
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 1723
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 1795
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 1822
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 1713
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 1668
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 1549,
+          "periodReturn": 0.07682376,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "301252",
+        "stockName": "同星科技",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004724",
+        "statusCode": "20",
+        "stageLabel": "已受理",
+        "stageDate": "2026-12-02",
+        "acceptedDate": "2026-12-02",
+        "proposedScaleYi": 6.5,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004724",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 4485,
+          "return5": 0.06481481,
+          "return20": 0.46329527,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 3154
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 3073
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 3382
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 3790
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 4013
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 4327
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 4197
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 3783
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 3543
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 3317
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 3176
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 2950
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 3540
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 4248
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 4212
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 4170
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 4427
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 4572
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 4385
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 4485
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 3154,
+          "periodReturn": 0.4220038,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "301376",
+        "stockName": "致欧科技",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004725",
+        "statusCode": "20",
+        "stageLabel": "已受理",
+        "stageDate": "2026-12-01",
+        "acceptedDate": "2026-12-01",
+        "proposedScaleYi": 5.1389,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004725",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 2210,
+          "return5": 0.02314815,
+          "return20": 0.0538865,
+          "aboveMa5": false,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 2221
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 2199
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 2149
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 2134
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 2126
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 2173
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 2197
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 2225
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 2280
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 2259
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 2248
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 2195
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 2202
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 2223
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 2160
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 2127
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 2193
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 2258
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 2279
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 2210
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 2221,
+          "periodReturn": -0.00495272,
+          "entryAssessment": null
+        },
+        "recentTrendError": null,
+        "entryAssessment": null
+      },
+      {
+        "stockCode": "301310",
+        "stockName": "鑫宏业",
+        "exchange": "SZ",
+        "board": "创业板",
+        "auditId": "1004705",
+        "statusCode": "20",
+        "stageLabel": "已受理",
+        "stageDate": "2026-12-01",
+        "acceptedDate": "2026-12-01",
+        "proposedScaleYi": 8.7762,
+        "registered": false,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "深交所再融资审核项目动态",
+        "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004705",
+        "registrationDisclosure": null,
+        "recentTrend": {
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 4125,
+          "return5": 0.04908444,
+          "return20": -0.10733607,
+          "aboveMa5": true,
+          "points": [
+            {
+              "date": "2026-11-05",
+              "closeFen": 4678
+            },
+            {
+              "date": "2026-11-06",
+              "closeFen": 4588
+            },
+            {
+              "date": "2026-11-09",
+              "closeFen": 4410
+            },
+            {
+              "date": "2026-11-10",
+              "closeFen": 4460
+            },
+            {
+              "date": "2026-11-11",
+              "closeFen": 4630
+            },
+            {
+              "date": "2026-11-12",
+              "closeFen": 4405
+            },
+            {
+              "date": "2026-11-13",
+              "closeFen": 4329
+            },
+            {
+              "date": "2026-11-16",
+              "closeFen": 4115
+            },
+            {
+              "date": "2026-11-17",
+              "closeFen": 3967
+            },
+            {
+              "date": "2026-11-18",
+              "closeFen": 3953
+            },
+            {
+              "date": "2026-11-19",
+              "closeFen": 4105
+            },
+            {
+              "date": "2026-11-20",
+              "closeFen": 4147
+            },
+            {
+              "date": "2026-11-23",
+              "closeFen": 4180
+            },
+            {
+              "date": "2026-11-24",
+              "closeFen": 4135
+            },
+            {
+              "date": "2026-11-25",
+              "closeFen": 3932
+            },
+            {
+              "date": "2026-11-26",
+              "closeFen": 3704
+            },
+            {
+              "date": "2026-11-27",
+              "closeFen": 4095
+            },
+            {
+              "date": "2026-11-30",
+              "closeFen": 4182
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 4122
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 4125
+            }
+          ],
+          "sourceName": "东方财富日K（备用）",
+          "basis": "recent_20_sessions",
+          "startDate": "2026-11-05",
+          "startPriceFen": 4678,
+          "periodReturn": -0.11821291,
           "entryAssessment": null
         },
         "recentTrendError": null,
@@ -2723,20 +2960,12 @@
         "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004708",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 8512,
-          "return5": 0.06081755,
-          "return20": -0.06440976,
-          "aboveMa5": true,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 8206,
+          "return5": 0.07099974,
+          "return20": -0.15835897,
+          "aboveMa5": false,
           "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 9300
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 9750
-            },
             {
               "date": "2026-11-05",
               "closeFen": 9898
@@ -2808,13 +3037,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 8512
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 8360
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 8206
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 9300,
-          "periodReturn": -0.08473118,
+          "startDate": "2026-11-05",
+          "startPriceFen": 9898,
+          "periodReturn": -0.17094362,
           "entryAssessment": null
         },
         "recentTrendError": null,
@@ -2838,20 +3075,12 @@
         "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004641",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1838,
-          "return5": 0.09015421,
-          "return20": -0.11888782,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 1885,
+          "return5": 0.15009152,
+          "return20": -0.08981169,
           "aboveMa5": true,
           "points": [
-            {
-              "date": "2026-11-03",
-              "closeFen": 1991
-            },
-            {
-              "date": "2026-11-04",
-              "closeFen": 2071
-            },
             {
               "date": "2026-11-05",
               "closeFen": 2119
@@ -2923,13 +3152,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 1838
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 1880
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 1885
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "recent_20_sessions",
-          "startDate": "2026-11-03",
-          "startPriceFen": 1991,
-          "periodReturn": -0.07684581,
+          "startDate": "2026-11-05",
+          "startPriceFen": 2119,
+          "periodReturn": -0.11042945,
           "entryAssessment": null
         },
         "recentTrendError": null,
@@ -2937,6 +3174,50 @@
       }
     ],
     "beforeIssueAnnouncement": [
+      {
+        "stockCode": "601717",
+        "stockName": "中创智领",
+        "exchange": "SH",
+        "board": "沪市主板",
+        "auditId": "1001231",
+        "statusCode": "50",
+        "stageLabel": "注册生效",
+        "stageDate": "2026-12-02",
+        "acceptedDate": "2026-06-18",
+        "proposedScaleYi": 43.5,
+        "registered": true,
+        "paused": false,
+        "terminal": false,
+        "sourceName": "上交所再融资审核项目动态",
+        "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001231&bussinesType=6",
+        "registrationDisclosure": null,
+        "recentTrend": null,
+        "recentTrendError": "注册生效后有效交易日不足",
+        "entryAssessment": {
+          "windowStatus": "buy_today",
+          "entryDate": "2026-12-03",
+          "entryPriceFen": null,
+          "referencePriceFen": 1556,
+          "referencePriceDate": "2026-12-02",
+          "priceBasis": "previous_close_estimate",
+          "factorDate": "2026-12-02",
+          "momentum20": 0.003870967741935516,
+          "volatility20": 0.19777449887408538,
+          "marketReturn10": 0.02317403,
+          "status": "participate",
+          "selected": true,
+          "budgetFen": 500000,
+          "targetBudgetFen": 500000,
+          "targetShares": 321,
+          "initialShares": 400,
+          "excessShares": 79,
+          "initialCashFen": 622400,
+          "temporaryCashRatio": 1.2448,
+          "reasons": [
+            "盘前条件通过；开盘价不高于80元时执行"
+          ]
+        }
+      },
       {
         "stockCode": "301279",
         "stockName": "金道科技",
@@ -2955,10 +3236,10 @@
         "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004385",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 2489,
-          "return5": 0.17129412,
-          "return20": 0.14859252,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 2499,
+          "return5": 0.18267866,
+          "return20": 0.28285421,
           "aboveMa5": true,
           "points": [
             {
@@ -2980,13 +3261,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 2489
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 2511
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 2499
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "registration_to_latest",
           "startDate": "2026-11-24",
           "startPriceFen": 2150,
-          "periodReturn": 0.15767442,
+          "periodReturn": 0.16232558,
           "entryAssessment": {
             "windowStatus": "entry_passed",
             "entryDate": "2026-11-25",
@@ -3056,10 +3345,10 @@
         "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001331&bussinesType=6",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 11147,
-          "return5": 0.40514307,
-          "return20": 0.60712226,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 11090,
+          "return5": 0.42252437,
+          "return20": 0.54845015,
           "aboveMa5": true,
           "points": [
             {
@@ -3113,13 +3402,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 11147
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 10653
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 11090
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "registration_to_latest",
           "startDate": "2026-11-12",
           "startPriceFen": 8159,
-          "periodReturn": 0.36622135,
+          "periodReturn": 0.3592352,
           "entryAssessment": {
             "windowStatus": "entry_passed",
             "entryDate": "2026-11-13",
@@ -3196,10 +3493,10 @@
           "note": "11月6日收盘后公开，交易所公告日期为11月7日；首个可交易日为11月9日。"
         },
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 1455,
-          "return5": 0.00344828,
-          "return20": -0.01422764,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 1458,
+          "return5": 0.00551724,
+          "return20": -0.03571429,
           "aboveMa5": true,
           "points": [
             {
@@ -3269,13 +3566,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 1455
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 1476
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 1458
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "registration_to_latest",
           "startDate": "2026-11-06",
           "startPriceFen": 1548,
-          "periodReturn": -0.05088063,
+          "periodReturn": -0.04892368,
           "entryAssessment": {
             "windowStatus": "entry_passed",
             "entryDate": "2026-11-09",
@@ -3341,10 +3646,10 @@
         "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001258&bussinesType=6",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 20974,
-          "return5": 0.0760864,
-          "return20": -0.09203463,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 24079,
+          "return5": 0.36579694,
+          "return20": 0.05291005,
           "aboveMa5": true,
           "points": [
             {
@@ -3418,13 +3723,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 20974
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 23071
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 24079
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "registration_to_latest",
           "startDate": "2026-11-05",
           "startPriceFen": 24550,
-          "periodReturn": -0.14566191,
+          "periodReturn": -0.01918534,
           "entryAssessment": {
             "windowStatus": "entry_passed",
             "entryDate": "2026-11-06",
@@ -3494,10 +3807,10 @@
         "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004373",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 4692,
-          "return5": 0.05580558,
-          "return20": -0.02432938,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 4895,
+          "return5": 0.18666667,
+          "return20": -0.05300832,
           "aboveMa5": true,
           "points": [
             {
@@ -3603,13 +3916,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 4692
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 4816
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 4895
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "registration_to_latest",
           "startDate": "2026-10-26",
           "startPriceFen": 5017,
-          "periodReturn": -0.06477975,
+          "periodReturn": -0.02431732,
           "entryAssessment": {
             "windowStatus": "entry_passed",
             "entryDate": "2026-10-26",
@@ -3679,10 +4000,10 @@
         "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1000985&bussinesType=6",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 413,
-          "return5": 0.00486618,
-          "return20": -0.01666667,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 416,
+          "return5": 0.02211302,
+          "return20": -0.01187648,
           "aboveMa5": true,
           "points": [
             {
@@ -3952,13 +4273,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 413
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 419
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 416
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "registration_to_latest",
           "startDate": "2026-08-20",
           "startPriceFen": 396,
-          "periodReturn": 0.04292929,
+          "periodReturn": 0.05050505,
           "entryAssessment": {
             "windowStatus": "entry_passed",
             "entryDate": "2026-08-21",
@@ -4024,10 +4353,10 @@
         "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004139",
         "registrationDisclosure": null,
         "recentTrend": {
-          "asOfDate": "2026-11-30",
-          "latestPriceFen": 3992,
-          "return5": 0.09942165,
-          "return20": -0.12283015,
+          "asOfDate": "2026-12-02",
+          "latestPriceFen": 3973,
+          "return5": 0.17266824,
+          "return20": -0.16533613,
           "aboveMa5": true,
           "points": [
             {
@@ -4333,13 +4662,21 @@
             {
               "date": "2026-11-30",
               "closeFen": 3992
+            },
+            {
+              "date": "2026-12-01",
+              "closeFen": 3886
+            },
+            {
+              "date": "2026-12-02",
+              "closeFen": 3973
             }
           ],
-          "sourceName": "腾讯证券日K",
+          "sourceName": "东方财富日K（备用）",
           "basis": "registration_to_latest",
           "startDate": "2026-08-07",
           "startPriceFen": 5015,
-          "periodReturn": -0.20398804,
+          "periodReturn": -0.20777667,
           "entryAssessment": {
             "windowStatus": "entry_passed",
             "entryDate": "2026-08-10",
@@ -4389,7 +4726,52 @@
       }
     ],
     "reminders": {
-      "buy": [],
+      "buy": [
+        {
+          "stockCode": "601717",
+          "stockName": "中创智领",
+          "exchange": "SH",
+          "board": "沪市主板",
+          "auditId": "1001231",
+          "statusCode": "50",
+          "stageLabel": "注册生效",
+          "stageDate": "2026-12-02",
+          "acceptedDate": "2026-06-18",
+          "proposedScaleYi": 43.5,
+          "registered": true,
+          "paused": false,
+          "terminal": false,
+          "sourceName": "上交所再融资审核项目动态",
+          "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001231&bussinesType=6",
+          "registrationDisclosure": null,
+          "recentTrend": null,
+          "recentTrendError": "注册生效后有效交易日不足",
+          "entryAssessment": {
+            "windowStatus": "buy_today",
+            "entryDate": "2026-12-03",
+            "entryPriceFen": null,
+            "referencePriceFen": 1556,
+            "referencePriceDate": "2026-12-02",
+            "priceBasis": "previous_close_estimate",
+            "factorDate": "2026-12-02",
+            "momentum20": 0.003870967741935516,
+            "volatility20": 0.19777449887408538,
+            "marketReturn10": 0.02317403,
+            "status": "participate",
+            "selected": true,
+            "budgetFen": 500000,
+            "targetBudgetFen": 500000,
+            "targetShares": 321,
+            "initialShares": 400,
+            "excessShares": 79,
+            "initialCashFen": 622400,
+            "temporaryCashRatio": 1.2448,
+            "reasons": [
+              "盘前条件通过；开盘价不高于80元时执行"
+            ]
+          }
+        }
+      ],
       "holding": [
         {
           "stockCode": "603043",
@@ -4416,10 +4798,10 @@
             "note": "11月6日收盘后公开，交易所公告日期为11月7日；首个可交易日为11月9日。"
           },
           "recentTrend": {
-            "asOfDate": "2026-11-30",
-            "latestPriceFen": 1455,
-            "return5": 0.00344828,
-            "return20": -0.01422764,
+            "asOfDate": "2026-12-02",
+            "latestPriceFen": 1458,
+            "return5": 0.00551724,
+            "return20": -0.03571429,
             "aboveMa5": true,
             "points": [
               {
@@ -4489,13 +4871,21 @@
               {
                 "date": "2026-11-30",
                 "closeFen": 1455
+              },
+              {
+                "date": "2026-12-01",
+                "closeFen": 1476
+              },
+              {
+                "date": "2026-12-02",
+                "closeFen": 1458
               }
             ],
-            "sourceName": "腾讯证券日K",
+            "sourceName": "东方财富日K（备用）",
             "basis": "registration_to_latest",
             "startDate": "2026-11-06",
             "startPriceFen": 1548,
-            "periodReturn": -0.05088063,
+            "periodReturn": -0.04892368,
             "entryAssessment": {
               "windowStatus": "entry_passed",
               "entryDate": "2026-11-09",
@@ -4561,10 +4951,10 @@
           "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1000985&bussinesType=6",
           "registrationDisclosure": null,
           "recentTrend": {
-            "asOfDate": "2026-11-30",
-            "latestPriceFen": 413,
-            "return5": 0.00486618,
-            "return20": -0.01666667,
+            "asOfDate": "2026-12-02",
+            "latestPriceFen": 416,
+            "return5": 0.02211302,
+            "return20": -0.01187648,
             "aboveMa5": true,
             "points": [
               {
@@ -4834,13 +5224,21 @@
               {
                 "date": "2026-11-30",
                 "closeFen": 413
+              },
+              {
+                "date": "2026-12-01",
+                "closeFen": 419
+              },
+              {
+                "date": "2026-12-02",
+                "closeFen": 416
               }
             ],
-            "sourceName": "腾讯证券日K",
+            "sourceName": "东方财富日K（备用）",
             "basis": "registration_to_latest",
             "startDate": "2026-08-20",
             "startPriceFen": 396,
-            "periodReturn": 0.04292929,
+            "periodReturn": 0.05050505,
             "entryAssessment": {
               "windowStatus": "entry_passed",
               "entryDate": "2026-08-21",
@@ -4906,10 +5304,10 @@
           "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004139",
           "registrationDisclosure": null,
           "recentTrend": {
-            "asOfDate": "2026-11-30",
-            "latestPriceFen": 3992,
-            "return5": 0.09942165,
-            "return20": -0.12283015,
+            "asOfDate": "2026-12-02",
+            "latestPriceFen": 3973,
+            "return5": 0.17266824,
+            "return20": -0.16533613,
             "aboveMa5": true,
             "points": [
               {
@@ -5215,13 +5613,21 @@
               {
                 "date": "2026-11-30",
                 "closeFen": 3992
+              },
+              {
+                "date": "2026-12-01",
+                "closeFen": 3886
+              },
+              {
+                "date": "2026-12-02",
+                "closeFen": 3973
               }
             ],
-            "sourceName": "腾讯证券日K",
+            "sourceName": "东方财富日K（备用）",
             "basis": "registration_to_latest",
             "startDate": "2026-08-07",
             "startPriceFen": 5015,
-            "periodReturn": -0.20398804,
+            "periodReturn": -0.20777667,
             "entryAssessment": {
               "windowStatus": "entry_passed",
               "entryDate": "2026-08-10",
@@ -36109,7 +36515,7 @@
         "bondCode": "123157",
         "bondName": "科蓝转债",
         "stockCode": "300663",
-        "stockName": "科蓝软件",
+        "stockName": "ST科蓝",
         "cohortYear": 2022,
         "entryDate": "2022-08-11",
         "plannedExitDate": "2022-08-29",
@@ -67778,7 +68184,7 @@
         "bondCode": "123157",
         "bondName": "科蓝转债",
         "stockCode": "300663",
-        "stockName": "科蓝软件",
+        "stockName": "ST科蓝",
         "cohortYear": 2022,
         "entryDate": "2022-08-11",
         "reductionDate": "2022-08-12",
@@ -304105,7 +304511,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",
@@ -304118,10 +304524,10 @@
       "exitEventId": "issue_announcement",
       "exitEventLabel": "最终发行公告",
       "entryAnnouncementDate": "2022-08-10",
-      "entryAnnouncementTitle": "关于向不特定对象发行可转换公司债券申请获得中国证券监督管理委员会同意注册批复的公告",
+      "entryAnnouncementTitle": "科蓝软件：关于向不特定对象发行可转换公司债券申请获得中国证券监督管理委员会同意注册批复的公告",
       "entrySourceUrl": "https://disc.static.szse.cn/disc/disk03/finalpage/2022-08-10/db1c903a-5f5e-4c2f-844d-2889eca45d2f.PDF",
       "exitAnnouncementDate": "2022-08-26",
-      "exitAnnouncementTitle": "北京科蓝软件系统股份有限公司向不特定对象发行可转换公司债券发行公告",
+      "exitAnnouncementTitle": "科蓝软件：北京科蓝软件系统股份有限公司向不特定对象发行可转换公司债券发行公告",
       "exitSourceUrl": "https://disc.static.szse.cn/disc/disk03/finalpage/2022-08-26/383ed256-5000-4165-8801-88ae6e50972b.PDF",
       "valid": true,
       "entryDate": "2022-08-11",
@@ -341231,7 +341637,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",
@@ -341244,10 +341650,10 @@
       "exitEventId": "issue_announcement",
       "exitEventLabel": "最终发行公告",
       "entryAnnouncementDate": "2022-06-15",
-      "entryAnnouncementTitle": "关于公司向不特定对象发行可转换公司债券申请获得深圳证券交易所创业板上市委员会审核通过的公告",
+      "entryAnnouncementTitle": "科蓝软件：关于公司向不特定对象发行可转换公司债券申请获得深圳证券交易所创业板上市委员会审核通过的公告",
       "entrySourceUrl": "https://disc.static.szse.cn/disc/disk03/finalpage/2022-06-15/8b62fdae-ccb1-46bb-9f3f-e03868851cdf.PDF",
       "exitAnnouncementDate": "2022-08-26",
-      "exitAnnouncementTitle": "北京科蓝软件系统股份有限公司向不特定对象发行可转换公司债券发行公告",
+      "exitAnnouncementTitle": "科蓝软件：北京科蓝软件系统股份有限公司向不特定对象发行可转换公司债券发行公告",
       "exitSourceUrl": "https://disc.static.szse.cn/disc/disk03/finalpage/2022-08-26/383ed256-5000-4165-8801-88ae6e50972b.PDF",
       "valid": true,
       "entryDate": "2022-06-16",
@@ -374975,7 +375381,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",
@@ -374988,10 +375394,10 @@
       "exitEventId": "registered",
       "exitEventLabel": "注册生效",
       "entryAnnouncementDate": "2022-06-15",
-      "entryAnnouncementTitle": "关于公司向不特定对象发行可转换公司债券申请获得深圳证券交易所创业板上市委员会审核通过的公告",
+      "entryAnnouncementTitle": "科蓝软件：关于公司向不特定对象发行可转换公司债券申请获得深圳证券交易所创业板上市委员会审核通过的公告",
       "entrySourceUrl": "https://disc.static.szse.cn/disc/disk03/finalpage/2022-06-15/8b62fdae-ccb1-46bb-9f3f-e03868851cdf.PDF",
       "exitAnnouncementDate": "2022-08-10",
-      "exitAnnouncementTitle": "关于向不特定对象发行可转换公司债券申请获得中国证券监督管理委员会同意注册批复的公告",
+      "exitAnnouncementTitle": "科蓝软件：关于向不特定对象发行可转换公司债券申请获得中国证券监督管理委员会同意注册批复的公告",
       "exitSourceUrl": "https://disc.static.szse.cn/disc/disk03/finalpage/2022-08-10/db1c903a-5f5e-4c2f-844d-2889eca45d2f.PDF",
       "valid": true,
       "entryDate": "2022-06-16",
@@ -387825,7 +388231,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",
@@ -394386,7 +394792,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",
@@ -402663,7 +403069,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",
@@ -409998,7 +410404,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",
@@ -414870,7 +415276,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",
@@ -417954,7 +418360,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",
@@ -422887,7 +423293,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "entryYear": 2022,
       "recordDate": "2022-08-29",

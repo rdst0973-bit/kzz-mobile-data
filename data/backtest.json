@@ -1,9 +1,9 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-11-30T22:00:02.285Z",
+    "generatedAt": "2026-12-02T22:01:11.648Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-12-01",
+    "coverageEnd": "2026-12-03",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -65,9 +65,9 @@
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-11-30T22:00:02.285Z",
+    "generatedAt": "2026-12-02T22:01:11.648Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-12-01",
+    "coverageEnd": "2026-12-03",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -58490,11 +58490,10 @@
             "comparedDates": 0,
             "differences": []
           },
-          "secondarySkippedReason": null
+          "secondarySkippedReason": "eastmoney historical K-line does not retain delisted bond; delistDate=2026-12-10"
         },
         "fetchErrors": [
-          "stock/eastmoney: historical cache miss during current-year update: eastmoney-stock-SZ-000552-2020-11-29-2020-12-17",
-          "bond/eastmoney: historical cache miss during current-year update: eastmoney-bond-SZ-127027-2021-01-22-2021-02-26"
+          "stock/eastmoney: historical cache miss during current-year update: eastmoney-stock-SZ-000552-2020-11-29-2020-12-17"
         ]
       }
     },
@@ -88453,7 +88452,7 @@
       "bondCode": "123157",
       "bondName": "科蓝转债",
       "stockCode": "300663",
-      "stockName": "科蓝软件",
+      "stockName": "ST科蓝",
       "exchange": "SZ",
       "stockBoard": "CHINEXT",
       "entryYear": 2022,
@@ -135489,7 +135488,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 25,
+          "barCount": 26,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -135743,7 +135742,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 20,
+          "barCount": 22,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -135870,7 +135869,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 21,
+          "barCount": 23,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -135997,7 +135996,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 17,
+          "barCount": 19,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136124,7 +136123,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 11,
+          "barCount": 13,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136251,7 +136250,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 13,
+          "barCount": 15,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136378,7 +136377,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 12,
+          "barCount": 14,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
