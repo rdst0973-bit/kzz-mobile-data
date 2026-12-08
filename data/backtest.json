@@ -1,9 +1,9 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-05T21:57:42.346Z",
+    "generatedAt": "2026-12-08T22:02:38.173Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-12-06",
+    "coverageEnd": "2026-12-09",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -65,9 +65,9 @@
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-05T21:57:42.346Z",
+    "generatedAt": "2026-12-08T22:02:38.173Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-12-06",
+    "coverageEnd": "2026-12-09",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -47872,7 +47872,7 @@
       "bondCode": "123062",
       "bondName": "三超转债",
       "stockCode": "300554",
-      "stockName": "三超新材",
+      "stockName": "博达新能",
       "exchange": "SZ",
       "stockBoard": "CHINEXT",
       "entryYear": 2020,
@@ -59197,11 +59197,9 @@
             "comparedDates": 0,
             "differences": []
           },
-          "secondarySkippedReason": null
+          "secondarySkippedReason": "eastmoney historical K-line does not retain delisted bond; delistDate=2026-12-15"
         },
-        "fetchErrors": [
-          "bond/eastmoney: historical cache miss during current-year update: eastmoney-bond-SZ-123088-2021-01-06-2021-02-10"
-        ]
+        "fetchErrors": []
       }
     },
     {
@@ -66079,11 +66077,10 @@
             "comparedDates": 0,
             "differences": []
           },
-          "secondarySkippedReason": null
+          "secondarySkippedReason": "eastmoney historical K-line does not retain delisted bond; delistDate=2026-12-10"
         },
         "fetchErrors": [
-          "stock/eastmoney: historical cache miss during current-year update: eastmoney-stock-SZ-002822-2021-04-05-2021-04-23",
-          "bond/eastmoney: historical cache miss during current-year update: eastmoney-bond-SZ-127033-2021-05-24-2021-06-28"
+          "stock/eastmoney: historical cache miss during current-year update: eastmoney-stock-SZ-002822-2021-04-05-2021-04-23"
         ]
       }
     },
@@ -135742,7 +135739,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 24,
+          "barCount": 26,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -135869,7 +135866,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 25,
+          "barCount": 26,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -135996,7 +135993,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 21,
+          "barCount": 23,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136123,7 +136120,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 15,
+          "barCount": 17,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136250,7 +136247,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 17,
+          "barCount": 19,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136377,7 +136374,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 16,
+          "barCount": 18,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
