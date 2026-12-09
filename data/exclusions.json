@@ -1,9 +1,9 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-08T22:02:38.173Z",
+    "generatedAt": "2026-12-09T22:05:36.376Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-12-09",
+    "coverageEnd": "2026-12-10",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -69,21 +69,20 @@
     "eastmoneyRowsAllYears": 1068,
     "migratedAliasesRemoved": 5,
     "inScopeCandidates": 984,
-    "staticFieldsReady": 983,
-    "staticFieldExclusions": 1,
-    "attemptedCandidates": 983,
-    "stockSeriesAvailable": 983,
-    "bondFiveBarsAvailable": 972,
-    "validBacktests": 955,
+    "staticFieldsReady": 984,
+    "staticFieldExclusions": 0,
+    "attemptedCandidates": 984,
+    "stockSeriesAvailable": 984,
+    "bondFiveBarsAvailable": 973,
+    "validBacktests": 956,
     "marketDataAuditExclusions": 4,
     "coreExclusions": 24,
-    "totalPublishedExclusions": 29
+    "totalPublishedExclusions": 28
   },
   "reasonCounts": {
     "historical_st_limit_ambiguous": 3,
     "incomplete_exit_window": 2,
     "missing_bond_bar": 17,
-    "missing_listing_date": 1,
     "missing_price_limit_reference": 1,
     "stock_buy_limit_up": 5
   },
@@ -161,83 +160,6 @@
             "differences": []
           },
           "secondarySkippedReason": "eastmoney historical K-line does not retain delisted bond; delistDate=2024-01-31"
-        },
-        "fetchErrors": []
-      }
-    },
-    {
-      "included": false,
-      "bondCode": "111027",
-      "bondName": "百龙转债",
-      "stockCode": "605016",
-      "stockName": "百龙创园",
-      "exchange": "SH",
-      "recordDate": "2026-11-13",
-      "subscriptionDate": "2026-11-16",
-      "listingDate": "2026-12-03",
-      "entryYear": 2026,
-      "reason": "incomplete_exit_window",
-      "detail": null,
-      "stage": "BACKTEST_CORE",
-      "sourceAudit": {
-        "staticFields": {
-          "sourcePresence": {
-            "cninfo": true,
-            "eastmoney": true
-          },
-          "verificationLevel": "official_cninfo_topic_plus_eastmoney_crosscheck",
-          "pdfVerified": false,
-          "sourceLinks": {
-            "cninfoAnnouncementSearch": "https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=111027",
-            "cninfoBondDisclosureHub": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Fipo%2Fbond",
-            "eastmoneyBondDetail": "https://data.eastmoney.com/kzz/detail/111027.html"
-          },
-          "fieldSources": {
-            "bondIdentity": "official_cninfo_topic",
-            "stockIdentity": "eastmoney_crosscheck",
-            "recordDate": "official_cninfo_topic+eastmoney_crosscheck",
-            "subscriptionDate": "official_cninfo_topic:F004D",
-            "listingDate": "eastmoney_crosscheck",
-            "allocationPerShare": "eastmoney_crosscheck:FIRST_PER_PREPLACING"
-          },
-          "announcementRecordDate": "2026-11-13",
-          "cninfoRecordDate": "2026-11-13",
-          "eastmoneyRecordDate": "2026-11-13",
-          "cninfoSubscriptionDate": "2026-11-16",
-          "eastmoneySubscriptionDate": "2026-11-16",
-          "corporateActionCheck": {
-            "source": "eastmoney-RPT_SHAREBONUS_DET",
-            "checkedDates": [
-              "2026-11-13",
-              "2026-11-16"
-            ],
-            "overlap": []
-          }
-        },
-        "stockDaily": {
-          "adoptedSource": "eastmoney-push2his-kline",
-          "barCount": 15,
-          "filledDates": [],
-          "crossCheck": {
-            "status": "MATCH",
-            "comparedDates": 2,
-            "differences": []
-          },
-          "priceLimitAudit": {
-            "method": "previous raw close × historical board limit; rounded to CNY 0.01",
-            "limitations": []
-          }
-        },
-        "bondDaily": {
-          "adoptedSource": "tencent-fqkline",
-          "barCount": 4,
-          "filledDates": [],
-          "crossCheck": {
-            "status": "MATCH",
-            "comparedDates": 4,
-            "differences": []
-          },
-          "secondarySkippedReason": null
         },
         "fetchErrors": []
       }
@@ -1015,32 +937,72 @@
       "exchange": "SH",
       "recordDate": "2026-11-20",
       "subscriptionDate": "2026-11-23",
-      "listingDate": null,
+      "listingDate": "2026-12-14",
       "entryYear": 2026,
-      "reason": "missing_listing_date",
+      "reason": "incomplete_exit_window",
       "detail": null,
-      "stage": "STATIC_FIELDS",
+      "stage": "BACKTEST_CORE",
       "sourceAudit": {
-        "verificationLevel": "official_cninfo_topic_plus_eastmoney_crosscheck",
-        "pdfVerified": false,
-        "sourceLinks": {
-          "cninfoAnnouncementSearch": "https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=113712",
-          "cninfoBondDisclosureHub": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Fipo%2Fbond",
-          "eastmoneyBondDetail": "https://data.eastmoney.com/kzz/detail/113712.html"
+        "staticFields": {
+          "sourcePresence": {
+            "cninfo": true,
+            "eastmoney": true
+          },
+          "verificationLevel": "official_cninfo_topic_plus_eastmoney_crosscheck",
+          "pdfVerified": false,
+          "sourceLinks": {
+            "cninfoAnnouncementSearch": "https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=113712",
+            "cninfoBondDisclosureHub": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Fipo%2Fbond",
+            "eastmoneyBondDetail": "https://data.eastmoney.com/kzz/detail/113712.html"
+          },
+          "fieldSources": {
+            "bondIdentity": "official_cninfo_topic",
+            "stockIdentity": "eastmoney_crosscheck",
+            "recordDate": "official_cninfo_topic+eastmoney_crosscheck",
+            "subscriptionDate": "official_cninfo_topic:F004D",
+            "listingDate": "eastmoney_crosscheck",
+            "allocationPerShare": "eastmoney_crosscheck:FIRST_PER_PREPLACING"
+          },
+          "announcementRecordDate": "2026-11-20",
+          "cninfoRecordDate": "2026-11-20",
+          "eastmoneyRecordDate": "2026-11-20",
+          "cninfoSubscriptionDate": "2026-11-23",
+          "eastmoneySubscriptionDate": "2026-11-23",
+          "corporateActionCheck": {
+            "source": "eastmoney-RPT_SHAREBONUS_DET",
+            "checkedDates": [
+              "2026-11-20",
+              "2026-11-23"
+            ],
+            "overlap": []
+          }
         },
-        "fieldSources": {
-          "bondIdentity": "official_cninfo_topic",
-          "stockIdentity": "eastmoney_crosscheck",
-          "recordDate": "official_cninfo_topic+eastmoney_crosscheck",
-          "subscriptionDate": "official_cninfo_topic:F004D",
-          "listingDate": "eastmoney_crosscheck",
-          "allocationPerShare": "eastmoney_crosscheck:FIRST_PER_PREPLACING"
+        "stockDaily": {
+          "adoptedSource": "eastmoney-push2his-kline",
+          "barCount": 15,
+          "filledDates": [],
+          "crossCheck": {
+            "status": "MATCH",
+            "comparedDates": 2,
+            "differences": []
+          },
+          "priceLimitAudit": {
+            "method": "previous raw close × historical board limit; rounded to CNY 0.01",
+            "limitations": []
+          }
         },
-        "announcementRecordDate": "2026-11-20",
-        "cninfoRecordDate": "2026-11-20",
-        "eastmoneyRecordDate": "2026-11-20",
-        "cninfoSubscriptionDate": "2026-11-23",
-        "eastmoneySubscriptionDate": "2026-11-23"
+        "bondDaily": {
+          "adoptedSource": null,
+          "barCount": 0,
+          "filledDates": [],
+          "crossCheck": {
+            "status": "SINGLE_SOURCE",
+            "comparedDates": 0,
+            "differences": []
+          },
+          "secondarySkippedReason": null
+        },
+        "fetchErrors": []
       }
     },
     {
@@ -2054,7 +2016,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 18,
+          "barCount": 19,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
