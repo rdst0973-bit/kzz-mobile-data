@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-12T22:04:20.580Z",
-    "coverageEnd": "2026-12-13",
+    "generatedAt": "2026-12-13T21:58:45.477Z",
+    "coverageEnd": "2026-12-14",
     "recordDateFutureHorizonDays": 60,
     "recentTrackingLookbackDays": 60,
     "decisionRule": "T-1开盘前锁定是否参与；只使用T-2收盘及更早的公开数据，锁定后不因T-1盘中行情回改。",
@@ -14,7 +14,7 @@
     "actionable": 0,
     "tracking": 1,
     "byPhase": {
-      "listing_scheduled": 1
+      "listed_awaiting_d5": 1
     }
   },
   "opportunities": [
@@ -26,7 +26,7 @@
       "exchange": "SH",
       "stockBoard": "MAIN",
       "entryYear": 2026,
-      "phase": "listing_scheduled",
+      "phase": "listed_awaiting_d5",
       "actionability": "track_only",
       "recordDate": "2026-11-20",
       "subscriptionDate": "2026-11-23",
@@ -34,7 +34,7 @@
       "decisionDeadline": "2026-11-20",
       "decisionTiming": "T-1_open",
       "decisionFactorCutoffDate": "2026-11-19",
-      "daysToRecordDate": -23,
+      "daysToRecordDate": -24,
       "allocationPerShareRaw": "5.5",
       "issuePriceFen": 10000,
       "targetFaceFen": 60000,
@@ -59,7 +59,7 @@
       "firstLimitDate": null,
       "openConfirmDate": null,
       "drawdownTriggerDate": null,
-      "strategyBState": "not_listed",
+      "strategyBState": "awaiting_first_bar",
       "sourceAudit": {
         "staticFields": {
           "sourcePresence": {
