@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-13T21:59:18.181Z",
-    "asOfDate": "2026-12-13",
+    "generatedAt": "2026-12-14T22:03:43.730Z",
+    "asOfDate": "2026-12-14",
     "coverageStart": "2007-07-12",
-    "coverageEnd": "2026-12-11",
+    "coverageEnd": "2026-12-14",
     "version": "rotation-frequency-study-v2",
     "completeSnapshot": true
   },
@@ -21,16 +21,21 @@
     "exclusions": "排除可交换债代码段、未上市项目，以及收盘价、转股价值或溢价率缺失或公式不一致的日记录"
   },
   "sample": {
-    "listedCandidates": 1037,
-    "historiesLoaded": 1037,
+    "listedCandidates": 1038,
+    "historiesLoaded": 1038,
     "historiesFetched": 305,
     "historyFailures": [],
-    "bondsWithValidRows": 1037,
-    "observedRows": 784246,
+    "bondsWithValidRows": 1038,
+    "observedRows": 784550,
     "formulaMismatchRows": 0,
     "completedPeriods": 221
   },
-  "marketSnapshot": null,
+  "marketSnapshot": {
+    "date": "2026-12-14",
+    "sampleCount": 304,
+    "average": 136.43873026315782,
+    "median": 126.4505
+  },
   "summary": {
     "periodCount": 221,
     "cumulativeReturn": 6.36438394806936,
@@ -2034,9 +2039,9 @@
         "entryPrice": 132.6,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 135.52,
-        "currentReturn": 0.02152111613876334
+        "currentDate": "2026-12-14",
+        "currentPrice": 133.92,
+        "currentReturn": 0.009454751131221684
       },
       {
         "code": "113062",
@@ -2047,9 +2052,9 @@
         "entryPrice": 123.824,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 123.625,
-        "currentReturn": -0.002107119782917721
+        "currentDate": "2026-12-14",
+        "currentPrice": 123.673,
+        "currentReturn": -0.0017194728001033717
       },
       {
         "code": "127061",
@@ -2060,9 +2065,9 @@
         "entryPrice": 84.3,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 88.699,
-        "currentReturn": 0.05168268090154221
+        "currentDate": "2026-12-14",
+        "currentPrice": 89.3,
+        "currentReturn": 0.058811981020166104
       },
       {
         "code": "113056",
@@ -2073,9 +2078,9 @@
         "entryPrice": 119.279,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 118.625,
-        "currentReturn": -0.005982943351302394
+        "currentDate": "2026-12-14",
+        "currentPrice": 119.009,
+        "currentReturn": -0.0027636004661339415
       },
       {
         "code": "113681",
@@ -2086,7 +2091,7 @@
         "entryPrice": 135.863,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
+        "currentDate": "2026-12-14",
         "currentPrice": 134.491,
         "currentReturn": -0.010598407955072331
       },
@@ -2099,9 +2104,9 @@
         "entryPrice": 199.271,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 191.05,
-        "currentReturn": -0.041755375844954756
+        "currentDate": "2026-12-14",
+        "currentPrice": 190.88,
+        "currentReturn": -0.04260848542939005
       },
       {
         "code": "113643",
@@ -2112,9 +2117,9 @@
         "entryPrice": 148.575,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 136.925,
-        "currentReturn": -0.07891157664479204
+        "currentDate": "2026-12-14",
+        "currentPrice": 137.959,
+        "currentReturn": -0.07195212855460192
       },
       {
         "code": "113631",
@@ -2125,9 +2130,9 @@
         "entryPrice": 123.043,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 123.356,
-        "currentReturn": 0.0020438261420802632
+        "currentDate": "2026-12-14",
+        "currentPrice": 124.593,
+        "currentReturn": 0.012097222109343775
       },
       {
         "code": "123107",
@@ -2138,9 +2143,9 @@
         "entryPrice": 108.984,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 110.501,
-        "currentReturn": 0.013419474418263355
+        "currentDate": "2026-12-14",
+        "currentPrice": 110.611,
+        "currentReturn": 0.014428796887616613
       },
       {
         "code": "113042",
@@ -2164,9 +2169,9 @@
         "entryPrice": 124.515,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 124.886,
-        "currentReturn": 0.00247956069549854
+        "currentDate": "2026-12-14",
+        "currentPrice": 125.62,
+        "currentReturn": 0.008374432799261144
       },
       {
         "code": "128142",
@@ -2190,9 +2195,9 @@
         "entryPrice": 113.273,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 112.48,
-        "currentReturn": -0.0075007857123939314
+        "currentDate": "2026-12-14",
+        "currentPrice": 112.697,
+        "currentReturn": -0.005585059987816943
       },
       {
         "code": "110099",
@@ -2203,9 +2208,9 @@
         "entryPrice": 144.06,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 141.416,
-        "currentReturn": -0.018853463834513418
+        "currentDate": "2026-12-14",
+        "currentPrice": 141.42,
+        "currentReturn": -0.018825697625989235
       },
       {
         "code": "113695",
@@ -2216,9 +2221,9 @@
         "entryPrice": 141.158,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 134.504,
-        "currentReturn": -0.04763866730897287
+        "currentDate": "2026-12-14",
+        "currentPrice": 132.45,
+        "currentReturn": -0.062189737740687756
       },
       {
         "code": "127045",
@@ -2229,9 +2234,9 @@
         "entryPrice": 110.74,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 110.88,
-        "currentReturn": 0.0007642225031604948
+        "currentDate": "2026-12-14",
+        "currentPrice": 111.3,
+        "currentReturn": 0.004556890012642201
       },
       {
         "code": "123091",
@@ -2242,9 +2247,9 @@
         "entryPrice": 110.895,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 110.854,
-        "currentReturn": -0.0008697191036565739
+        "currentDate": "2026-12-14",
+        "currentPrice": 110.851,
+        "currentReturn": -0.0008967717209972799
       },
       {
         "code": "113052",
@@ -2255,9 +2260,9 @@
         "entryPrice": 111.303,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 111.165,
-        "currentReturn": -0.0017398587639146364
+        "currentDate": "2026-12-14",
+        "currentPrice": 111.131,
+        "currentReturn": -0.00204533121299516
       },
       {
         "code": "127070",
@@ -2268,9 +2273,9 @@
         "entryPrice": 171.3,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 169.69,
-        "currentReturn": -0.009898715703444305
+        "currentDate": "2026-12-14",
+        "currentPrice": 179,
+        "currentReturn": 0.04445037945125513
       },
       {
         "code": "127084",
@@ -2281,9 +2286,9 @@
         "entryPrice": 132.57,
         "entryDate": "2026-12-01",
         "weight": 0.05,
-        "currentDate": "2026-12-11",
-        "currentPrice": 131.56,
-        "currentReturn": -0.008118616579920024
+        "currentDate": "2026-12-14",
+        "currentPrice": 131.766,
+        "currentReturn": -0.006564720525005618
       }
     ]
   },
@@ -6287,9 +6292,9 @@
             "entryPrice": 132.6,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 135.52,
-            "currentReturn": 0.02152111613876334
+            "currentDate": "2026-12-14",
+            "currentPrice": 133.92,
+            "currentReturn": 0.009454751131221684
           },
           {
             "code": "113062",
@@ -6300,9 +6305,9 @@
             "entryPrice": 123.824,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 123.625,
-            "currentReturn": -0.002107119782917721
+            "currentDate": "2026-12-14",
+            "currentPrice": 123.673,
+            "currentReturn": -0.0017194728001033717
           },
           {
             "code": "127061",
@@ -6313,9 +6318,9 @@
             "entryPrice": 84.3,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 88.699,
-            "currentReturn": 0.05168268090154221
+            "currentDate": "2026-12-14",
+            "currentPrice": 89.3,
+            "currentReturn": 0.058811981020166104
           },
           {
             "code": "113056",
@@ -6326,9 +6331,9 @@
             "entryPrice": 119.279,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 118.625,
-            "currentReturn": -0.005982943351302394
+            "currentDate": "2026-12-14",
+            "currentPrice": 119.009,
+            "currentReturn": -0.0027636004661339415
           },
           {
             "code": "113681",
@@ -6339,7 +6344,7 @@
             "entryPrice": 135.863,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
+            "currentDate": "2026-12-14",
             "currentPrice": 134.491,
             "currentReturn": -0.010598407955072331
           },
@@ -6352,9 +6357,9 @@
             "entryPrice": 199.271,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 191.05,
-            "currentReturn": -0.041755375844954756
+            "currentDate": "2026-12-14",
+            "currentPrice": 190.88,
+            "currentReturn": -0.04260848542939005
           },
           {
             "code": "113643",
@@ -6365,9 +6370,9 @@
             "entryPrice": 148.575,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 136.925,
-            "currentReturn": -0.07891157664479204
+            "currentDate": "2026-12-14",
+            "currentPrice": 137.959,
+            "currentReturn": -0.07195212855460192
           },
           {
             "code": "113631",
@@ -6378,9 +6383,9 @@
             "entryPrice": 123.043,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 123.356,
-            "currentReturn": 0.0020438261420802632
+            "currentDate": "2026-12-14",
+            "currentPrice": 124.593,
+            "currentReturn": 0.012097222109343775
           },
           {
             "code": "123107",
@@ -6391,9 +6396,9 @@
             "entryPrice": 108.984,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.501,
-            "currentReturn": 0.013419474418263355
+            "currentDate": "2026-12-14",
+            "currentPrice": 110.611,
+            "currentReturn": 0.014428796887616613
           },
           {
             "code": "113042",
@@ -6417,9 +6422,9 @@
             "entryPrice": 124.515,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 124.886,
-            "currentReturn": 0.00247956069549854
+            "currentDate": "2026-12-14",
+            "currentPrice": 125.62,
+            "currentReturn": 0.008374432799261144
           },
           {
             "code": "128142",
@@ -6443,9 +6448,9 @@
             "entryPrice": 113.273,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 112.48,
-            "currentReturn": -0.0075007857123939314
+            "currentDate": "2026-12-14",
+            "currentPrice": 112.697,
+            "currentReturn": -0.005585059987816943
           },
           {
             "code": "110099",
@@ -6456,9 +6461,9 @@
             "entryPrice": 144.06,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 141.416,
-            "currentReturn": -0.018853463834513418
+            "currentDate": "2026-12-14",
+            "currentPrice": 141.42,
+            "currentReturn": -0.018825697625989235
           },
           {
             "code": "113695",
@@ -6469,9 +6474,9 @@
             "entryPrice": 141.158,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 134.504,
-            "currentReturn": -0.04763866730897287
+            "currentDate": "2026-12-14",
+            "currentPrice": 132.45,
+            "currentReturn": -0.062189737740687756
           },
           {
             "code": "127045",
@@ -6482,9 +6487,9 @@
             "entryPrice": 110.74,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.88,
-            "currentReturn": 0.0007642225031604948
+            "currentDate": "2026-12-14",
+            "currentPrice": 111.3,
+            "currentReturn": 0.004556890012642201
           },
           {
             "code": "123091",
@@ -6495,9 +6500,9 @@
             "entryPrice": 110.895,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.854,
-            "currentReturn": -0.0008697191036565739
+            "currentDate": "2026-12-14",
+            "currentPrice": 110.851,
+            "currentReturn": -0.0008967717209972799
           },
           {
             "code": "113052",
@@ -6508,9 +6513,9 @@
             "entryPrice": 111.303,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 111.165,
-            "currentReturn": -0.0017398587639146364
+            "currentDate": "2026-12-14",
+            "currentPrice": 111.131,
+            "currentReturn": -0.00204533121299516
           },
           {
             "code": "127070",
@@ -6521,9 +6526,9 @@
             "entryPrice": 171.3,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 169.69,
-            "currentReturn": -0.009898715703444305
+            "currentDate": "2026-12-14",
+            "currentPrice": 179,
+            "currentReturn": 0.04445037945125513
           },
           {
             "code": "127084",
@@ -6534,9 +6539,9 @@
             "entryPrice": 132.57,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 131.56,
-            "currentReturn": -0.008118616579920024
+            "currentDate": "2026-12-14",
+            "currentPrice": 131.766,
+            "currentReturn": -0.006564720525005618
           }
         ]
       },
@@ -10540,9 +10545,9 @@
             "entryPrice": 84.3,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 88.699,
-            "currentReturn": 0.05168268090154221
+            "currentDate": "2026-12-14",
+            "currentPrice": 89.3,
+            "currentReturn": 0.058811981020166104
           },
           {
             "code": "123107",
@@ -10553,9 +10558,9 @@
             "entryPrice": 108.984,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.501,
-            "currentReturn": 0.013419474418263355
+            "currentDate": "2026-12-14",
+            "currentPrice": 110.611,
+            "currentReturn": 0.014428796887616613
           },
           {
             "code": "128142",
@@ -10592,9 +10597,9 @@
             "entryPrice": 78.81,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 77.832,
-            "currentReturn": -0.012909592691282945
+            "currentDate": "2026-12-14",
+            "currentPrice": 78.184,
+            "currentReturn": -0.008443154422027754
           },
           {
             "code": "113056",
@@ -10605,9 +10610,9 @@
             "entryPrice": 119.279,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 118.625,
-            "currentReturn": -0.005982943351302394
+            "currentDate": "2026-12-14",
+            "currentPrice": 119.009,
+            "currentReturn": -0.0027636004661339415
           },
           {
             "code": "118020",
@@ -10618,9 +10623,9 @@
             "entryPrice": 92.086,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 90.811,
-            "currentReturn": -0.014345752883174356
+            "currentDate": "2026-12-14",
+            "currentPrice": 90.89,
+            "currentReturn": -0.01348785917511891
           },
           {
             "code": "127033",
@@ -10644,9 +10649,9 @@
             "entryPrice": 123.824,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 123.625,
-            "currentReturn": -0.002107119782917721
+            "currentDate": "2026-12-14",
+            "currentPrice": 123.673,
+            "currentReturn": -0.0017194728001033717
           },
           {
             "code": "127040",
@@ -10657,9 +10662,9 @@
             "entryPrice": 113.273,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 112.48,
-            "currentReturn": -0.0075007857123939314
+            "currentDate": "2026-12-14",
+            "currentPrice": 112.697,
+            "currentReturn": -0.005585059987816943
           },
           {
             "code": "127045",
@@ -10670,9 +10675,9 @@
             "entryPrice": 110.74,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.88,
-            "currentReturn": 0.0007642225031604948
+            "currentDate": "2026-12-14",
+            "currentPrice": 111.3,
+            "currentReturn": 0.004556890012642201
           },
           {
             "code": "123091",
@@ -10683,9 +10688,9 @@
             "entryPrice": 110.895,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.854,
-            "currentReturn": -0.0008697191036565739
+            "currentDate": "2026-12-14",
+            "currentPrice": 110.851,
+            "currentReturn": -0.0008967717209972799
           },
           {
             "code": "113052",
@@ -10696,9 +10701,9 @@
             "entryPrice": 111.303,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 111.165,
-            "currentReturn": -0.0017398587639146364
+            "currentDate": "2026-12-14",
+            "currentPrice": 111.131,
+            "currentReturn": -0.00204533121299516
           },
           {
             "code": "110095",
@@ -10709,9 +10714,9 @@
             "entryPrice": 102.16,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 99.557,
-            "currentReturn": -0.025979639780736086
+            "currentDate": "2026-12-14",
+            "currentPrice": 98.113,
+            "currentReturn": -0.04011433046202034
           },
           {
             "code": "113631",
@@ -10722,9 +10727,9 @@
             "entryPrice": 123.043,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 123.356,
-            "currentReturn": 0.0020438261420802632
+            "currentDate": "2026-12-14",
+            "currentPrice": 124.593,
+            "currentReturn": 0.012097222109343775
           },
           {
             "code": "127110",
@@ -10735,9 +10740,9 @@
             "entryPrice": 132.6,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 135.52,
-            "currentReturn": 0.02152111613876334
+            "currentDate": "2026-12-14",
+            "currentPrice": 133.92,
+            "currentReturn": 0.009454751131221684
           },
           {
             "code": "118034",
@@ -10748,9 +10753,9 @@
             "entryPrice": 107.391,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 103.887,
-            "currentReturn": -0.03312843255021375
+            "currentDate": "2026-12-14",
+            "currentPrice": 101.423,
+            "currentReturn": -0.056072627128902874
           },
           {
             "code": "127056",
@@ -10761,9 +10766,9 @@
             "entryPrice": 112.21,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.166,
-            "currentReturn": -0.018715845290081023
+            "currentDate": "2026-12-14",
+            "currentPrice": 110.5,
+            "currentReturn": -0.0157392834863202
           },
           {
             "code": "113058",
@@ -10774,9 +10779,9 @@
             "entryPrice": 115.222,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 114.518,
-            "currentReturn": -0.006609944281473934
+            "currentDate": "2026-12-14",
+            "currentPrice": 114.523,
+            "currentReturn": -0.006566549790838538
           },
           {
             "code": "111000",
@@ -10787,9 +10792,9 @@
             "entryPrice": 124.515,
             "entryDate": "2026-12-01",
             "weight": 0.05,
-            "currentDate": "2026-12-11",
-            "currentPrice": 124.886,
-            "currentReturn": 0.00247956069549854
+            "currentDate": "2026-12-14",
+            "currentPrice": 125.62,
+            "currentReturn": 0.008374432799261144
           }
         ]
       },
@@ -14793,9 +14798,9 @@
             "entryPrice": 84.3,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 88.699,
-            "currentReturn": 0.05168268090154221
+            "currentDate": "2026-12-14",
+            "currentPrice": 89.3,
+            "currentReturn": 0.058811981020166104
           },
           {
             "code": "123107",
@@ -14806,9 +14811,9 @@
             "entryPrice": 108.984,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.501,
-            "currentReturn": 0.013419474418263355
+            "currentDate": "2026-12-14",
+            "currentPrice": 110.611,
+            "currentReturn": 0.014428796887616613
           },
           {
             "code": "128142",
@@ -14845,9 +14850,9 @@
             "entryPrice": 78.81,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 77.832,
-            "currentReturn": -0.012909592691282945
+            "currentDate": "2026-12-14",
+            "currentPrice": 78.184,
+            "currentReturn": -0.008443154422027754
           },
           {
             "code": "113056",
@@ -14858,9 +14863,9 @@
             "entryPrice": 119.279,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 118.625,
-            "currentReturn": -0.005982943351302394
+            "currentDate": "2026-12-14",
+            "currentPrice": 119.009,
+            "currentReturn": -0.0027636004661339415
           },
           {
             "code": "118020",
@@ -14871,9 +14876,9 @@
             "entryPrice": 92.086,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 90.811,
-            "currentReturn": -0.014345752883174356
+            "currentDate": "2026-12-14",
+            "currentPrice": 90.89,
+            "currentReturn": -0.01348785917511891
           },
           {
             "code": "127033",
@@ -14897,9 +14902,9 @@
             "entryPrice": 123.824,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 123.625,
-            "currentReturn": -0.002107119782917721
+            "currentDate": "2026-12-14",
+            "currentPrice": 123.673,
+            "currentReturn": -0.0017194728001033717
           },
           {
             "code": "127040",
@@ -14910,9 +14915,9 @@
             "entryPrice": 113.273,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 112.48,
-            "currentReturn": -0.0075007857123939314
+            "currentDate": "2026-12-14",
+            "currentPrice": 112.697,
+            "currentReturn": -0.005585059987816943
           }
         ]
       },
@@ -16914,17 +16919,17 @@
       "rebalanceFrequency": "weekly",
       "portfolioSize": 10,
       "summary": {
-        "periodCount": 945,
-        "cumulativeReturn": 1.0438375191157925,
-        "grossCumulativeReturn": 4.253996134838106,
-        "annualizedReturn": 0.038484778605966996,
+        "periodCount": 946,
+        "cumulativeReturn": 1.055841429462396,
+        "grossCumulativeReturn": 4.290108013742062,
+        "annualizedReturn": 0.03876609439916834,
         "maxDrawdown": -0.4662371134571658,
-        "positiveMonthRate": 0.4931216931216931,
-        "averageHoldings": 9.36084656084656,
-        "benchmarkCumulativeReturn": 0.16783222482531257,
-        "benchmarkAnnualizedReturn": 0.008229841401935278,
+        "positiveMonthRate": 0.49365750528541225,
+        "averageHoldings": 9.361522198731501,
+        "benchmarkCumulativeReturn": 0.1727535909793676,
+        "benchmarkAnnualizedReturn": 0.008445261431090145,
         "benchmarkMaxDrawdown": -0.5170075122992079,
-        "excessCumulativeReturn": 0.8760052942904799
+        "excessCumulativeReturn": 0.8830878384830283
       },
       "annual": [
         {
@@ -17091,12 +17096,12 @@
         },
         {
           "year": 2026,
-          "months": 47,
-          "return": -0.07831904886701813,
-          "benchmarkReturn": -0.13498066367095995,
-          "excessReturn": 0.05666161480394183,
+          "months": 48,
+          "return": -0.07290581253972006,
+          "benchmarkReturn": -0.13133538244484055,
+          "excessReturn": 0.05842956990512049,
           "maxDrawdown": -0.13344611816220564,
-          "positiveMonths": 18
+          "positiveMonths": 19
         }
       ],
       "curve": [
@@ -20879,6 +20884,10 @@
         {
           "date": "2026-12-07",
           "nav": 2.0438375191157925
+        },
+        {
+          "date": "2026-12-14",
+          "nav": 2.055841429462396
         }
       ],
       "benchmarkCurve": [
@@ -24661,173 +24670,177 @@
         {
           "date": "2026-12-07",
           "nav": 1.1678322248253126
+        },
+        {
+          "date": "2026-12-14",
+          "nav": 1.1727535909793676
         }
       ],
       "sensitivity": [
         {
           "size": 10,
-          "periodCount": 945,
-          "cumulativeReturn": 1.0438375191157925,
-          "grossCumulativeReturn": 4.253996134838106,
-          "annualizedReturn": 0.038484778605966996,
+          "periodCount": 946,
+          "cumulativeReturn": 1.055841429462396,
+          "grossCumulativeReturn": 4.290108013742062,
+          "annualizedReturn": 0.03876609439916834,
           "maxDrawdown": -0.4662371134571658,
-          "positiveMonthRate": 0.4931216931216931,
-          "averageHoldings": 9.36084656084656
+          "positiveMonthRate": 0.49365750528541225,
+          "averageHoldings": 9.361522198731501
         },
         {
           "size": 20,
-          "periodCount": 945,
-          "cumulativeReturn": 0.8725749943459586,
-          "grossCumulativeReturn": 3.8139297976807756,
-          "annualizedReturn": 0.03369474649421589,
+          "periodCount": 946,
+          "cumulativeReturn": 0.8772084003993577,
+          "grossCumulativeReturn": 3.8306550749719124,
+          "annualizedReturn": 0.03379491914389665,
           "maxDrawdown": -0.5077062155139732,
-          "positiveMonthRate": 0.5068783068783069,
-          "averageHoldings": 16.27830687830688
+          "positiveMonthRate": 0.507399577167019,
+          "averageHoldings": 16.282241014799155
         },
         {
           "size": 30,
-          "periodCount": 945,
-          "cumulativeReturn": 1.2877573553821606,
-          "grossCumulativeReturn": 4.879997594484725,
-          "annualizedReturn": 0.04468838034708211,
+          "periodCount": 946,
+          "cumulativeReturn": 1.2931788723117261,
+          "grossCumulativeReturn": 4.89981198351688,
+          "annualizedReturn": 0.044772688381427006,
           "maxDrawdown": -0.5033856890176445,
-          "positiveMonthRate": 0.5121693121693122,
-          "averageHoldings": 21.57037037037037
+          "positiveMonthRate": 0.5126849894291755,
+          "averageHoldings": 21.57928118393235
         }
       ],
       "current": {
-        "signalDate": "2026-12-04",
-        "entryDate": "2026-12-07",
+        "signalDate": "2026-12-11",
+        "entryDate": "2026-12-14",
         "holdings": [
           {
             "code": "127061",
             "name": "美锦转债",
-            "signalPremium": 5.67979636,
-            "signalPrice": 83.752,
-            "signalScore": 89.43179635999999,
-            "entryPrice": 83.299,
-            "entryDate": "2026-12-07",
+            "signalPremium": 7.99492281,
+            "signalPrice": 88.699,
+            "signalScore": 96.69392281,
+            "entryPrice": 89.3,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 88.699,
-            "currentReturn": 0.06432670860394468
-          },
-          {
-            "code": "118027",
-            "name": "宏图转债",
-            "signalPremium": 22.27803226,
-            "signalPrice": 72.065,
-            "signalScore": 94.34303226,
-            "entryPrice": 73.312,
-            "entryDate": "2026-12-07",
-            "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 70.096,
-            "currentReturn": -0.04436730685290263
+            "currentDate": "2026-12-14",
+            "currentPrice": 89.3,
+            "currentReturn": -0.0005
           },
           {
             "code": "123107",
             "name": "温氏转债",
-            "signalPremium": 4.71564119,
-            "signalPrice": 109.011,
-            "signalScore": 113.72664119,
-            "entryPrice": 109.543,
-            "entryDate": "2026-12-07",
+            "signalPremium": 1.65586564,
+            "signalPrice": 110.501,
+            "signalScore": 112.15686564,
+            "entryPrice": 110.611,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.501,
-            "currentReturn": 0.008245424171330062
-          },
-          {
-            "code": "110092",
-            "name": "三房转债",
-            "signalPremium": 39.03540541,
-            "signalPrice": 76.212,
-            "signalScore": 115.24740541,
-            "entryPrice": 74.754,
-            "entryDate": "2026-12-07",
-            "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 78.709,
-            "currentReturn": 0.05240686785991383
-          },
-          {
-            "code": "128142",
-            "name": "新乳转债",
-            "signalPremium": 6.94952725,
-            "signalPrice": 109.883,
-            "signalScore": 116.83252725,
-            "entryPrice": 110.449,
-            "entryDate": "2026-12-07",
-            "weight": 0.1,
-            "currentDate": "2026-12-08",
-            "currentPrice": 110.229,
-            "currentReturn": -0.0024918695506523365
-          },
-          {
-            "code": "127040",
-            "name": "国泰转债",
-            "signalPremium": 7.54509472,
-            "signalPrice": 111.155,
-            "signalScore": 118.70009472,
-            "entryPrice": 112.3,
-            "entryDate": "2026-12-07",
-            "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 112.48,
-            "currentReturn": 0.0011028495102404783
-          },
-          {
-            "code": "118020",
-            "name": "芳源转债",
-            "signalPremium": 30.36505263,
-            "signalPrice": 88.462,
-            "signalScore": 118.82705263,
-            "entryPrice": 88.735,
-            "entryDate": "2026-12-07",
-            "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 90.811,
-            "currentReturn": 0.022895503465374556
-          },
-          {
-            "code": "127045",
-            "name": "牧原转债",
-            "signalPremium": 10.01265116,
-            "signalPrice": 109.2,
-            "signalScore": 119.21265116000001,
-            "entryPrice": 109.599,
-            "entryDate": "2026-12-07",
-            "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.88,
-            "currentReturn": 0.011188062847288627
+            "currentDate": "2026-12-14",
+            "currentPrice": 110.611,
+            "currentReturn": -0.0005
           },
           {
             "code": "110081",
             "name": "闻泰转债",
-            "signalPremium": 39.67088608,
-            "signalPrice": 79.69,
-            "signalScore": 119.36088608,
-            "entryPrice": 78.375,
-            "entryDate": "2026-12-07",
+            "signalPremium": 38.16331361,
+            "signalPrice": 77.832,
+            "signalScore": 115.99531361,
+            "entryPrice": 78.184,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 77.832,
-            "currentReturn": -0.007428229665071895
+            "currentDate": "2026-12-14",
+            "currentPrice": 78.184,
+            "currentReturn": -0.0005
+          },
+          {
+            "code": "127040",
+            "name": "国泰转债",
+            "signalPremium": 6.09920844,
+            "signalPrice": 112.48,
+            "signalScore": 118.57920844,
+            "entryPrice": 112.697,
+            "entryDate": "2026-12-14",
+            "weight": 0.1,
+            "currentDate": "2026-12-14",
+            "currentPrice": 112.697,
+            "currentReturn": -0.0005
+          },
+          {
+            "code": "127045",
+            "name": "牧原转债",
+            "signalPremium": 8.28046889,
+            "signalPrice": 110.88,
+            "signalScore": 119.16046888999999,
+            "entryPrice": 111.3,
+            "entryDate": "2026-12-14",
+            "weight": 0.1,
+            "currentDate": "2026-12-14",
+            "currentPrice": 111.3,
+            "currentReturn": -0.0005
+          },
+          {
+            "code": "118020",
+            "name": "芳源转债",
+            "signalPremium": 29.39989822,
+            "signalPrice": 90.811,
+            "signalScore": 120.21089822,
+            "entryPrice": 90.89,
+            "entryDate": "2026-12-14",
+            "weight": 0.1,
+            "currentDate": "2026-12-14",
+            "currentPrice": 90.89,
+            "currentReturn": -0.0005
           },
           {
             "code": "113056",
             "name": "重银转债",
-            "signalPremium": 2.53678873,
-            "signalPrice": 118.44,
-            "signalScore": 120.97678873,
-            "entryPrice": 117.75,
-            "entryDate": "2026-12-07",
+            "signalPremium": 2.89016933,
+            "signalPrice": 118.625,
+            "signalScore": 121.51516933,
+            "entryPrice": 119.009,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 118.625,
-            "currentReturn": 0.006930997876857858
+            "currentDate": "2026-12-14",
+            "currentPrice": 119.009,
+            "currentReturn": -0.0005
+          },
+          {
+            "code": "110092",
+            "name": "三房转债",
+            "signalPremium": 44.56755102,
+            "signalPrice": 78.709,
+            "signalScore": 123.27655102,
+            "entryPrice": 81.7,
+            "entryDate": "2026-12-14",
+            "weight": 0.1,
+            "currentDate": "2026-12-14",
+            "currentPrice": 81.7,
+            "currentReturn": -0.0005
+          },
+          {
+            "code": "113062",
+            "name": "常银转债",
+            "signalPremium": 0.95055821,
+            "signalPrice": 123.625,
+            "signalScore": 124.57555821,
+            "entryPrice": 123.673,
+            "entryDate": "2026-12-14",
+            "weight": 0.1,
+            "currentDate": "2026-12-14",
+            "currentPrice": 123.673,
+            "currentReturn": -0.0005
+          },
+          {
+            "code": "113052",
+            "name": "兴业转债",
+            "signalPremium": 15.1106713,
+            "signalPrice": 111.165,
+            "signalScore": 126.2756713,
+            "entryPrice": 111.131,
+            "entryDate": "2026-12-14",
+            "weight": 0.1,
+            "currentDate": "2026-12-14",
+            "currentPrice": 111.131,
+            "currentReturn": -0.0005
           }
         ]
       },
@@ -33336,6 +33349,15 @@
           "averageSignalPremium": 8.954283473,
           "grossReturn": -0.004398583493969643,
           "netReturn": -0.005398583493969643
+        },
+        {
+          "signalDate": "2026-12-04",
+          "entryDate": "2026-12-07",
+          "exitDate": "2026-12-14",
+          "holdingCount": 10,
+          "averageSignalPremium": 16.878887579,
+          "grossReturn": 0.0068732214446267535,
+          "netReturn": 0.0058732214446267535
         }
       ]
     },
@@ -35347,9 +35369,9 @@
             "entryPrice": 132.6,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 135.52,
-            "currentReturn": 0.02152111613876334
+            "currentDate": "2026-12-14",
+            "currentPrice": 133.92,
+            "currentReturn": 0.009454751131221684
           },
           {
             "code": "113062",
@@ -35360,9 +35382,9 @@
             "entryPrice": 123.824,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 123.625,
-            "currentReturn": -0.002107119782917721
+            "currentDate": "2026-12-14",
+            "currentPrice": 123.673,
+            "currentReturn": -0.0017194728001033717
           },
           {
             "code": "127061",
@@ -35373,9 +35395,9 @@
             "entryPrice": 84.3,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 88.699,
-            "currentReturn": 0.05168268090154221
+            "currentDate": "2026-12-14",
+            "currentPrice": 89.3,
+            "currentReturn": 0.058811981020166104
           },
           {
             "code": "113056",
@@ -35386,9 +35408,9 @@
             "entryPrice": 119.279,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 118.625,
-            "currentReturn": -0.005982943351302394
+            "currentDate": "2026-12-14",
+            "currentPrice": 119.009,
+            "currentReturn": -0.0027636004661339415
           },
           {
             "code": "113681",
@@ -35399,7 +35421,7 @@
             "entryPrice": 135.863,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
+            "currentDate": "2026-12-14",
             "currentPrice": 134.491,
             "currentReturn": -0.010598407955072331
           },
@@ -35412,9 +35434,9 @@
             "entryPrice": 199.271,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 191.05,
-            "currentReturn": -0.041755375844954756
+            "currentDate": "2026-12-14",
+            "currentPrice": 190.88,
+            "currentReturn": -0.04260848542939005
           },
           {
             "code": "113643",
@@ -35425,9 +35447,9 @@
             "entryPrice": 148.575,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 136.925,
-            "currentReturn": -0.07891157664479204
+            "currentDate": "2026-12-14",
+            "currentPrice": 137.959,
+            "currentReturn": -0.07195212855460192
           },
           {
             "code": "113631",
@@ -35438,9 +35460,9 @@
             "entryPrice": 123.043,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 123.356,
-            "currentReturn": 0.0020438261420802632
+            "currentDate": "2026-12-14",
+            "currentPrice": 124.593,
+            "currentReturn": 0.012097222109343775
           },
           {
             "code": "123107",
@@ -35451,9 +35473,9 @@
             "entryPrice": 108.984,
             "entryDate": "2026-12-01",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.501,
-            "currentReturn": 0.013419474418263355
+            "currentDate": "2026-12-14",
+            "currentPrice": 110.611,
+            "currentReturn": 0.014428796887616613
           },
           {
             "code": "113042",
@@ -37468,17 +37490,17 @@
       "rebalanceFrequency": "weekly",
       "portfolioSize": 10,
       "summary": {
-        "periodCount": 945,
-        "cumulativeReturn": 4.41656091292659,
-        "grossCumulativeReturn": 12.913581938556549,
-        "annualizedReturn": 0.09335414493906202,
+        "periodCount": 946,
+        "cumulativeReturn": 4.43168728764114,
+        "grossCumulativeReturn": 12.966350812147404,
+        "annualizedReturn": 0.09341636256081443,
         "maxDrawdown": -0.4716409340325525,
-        "positiveMonthRate": 0.508994708994709,
-        "averageHoldings": 9.36084656084656,
-        "benchmarkCumulativeReturn": 0.16783222482531213,
-        "benchmarkAnnualizedReturn": 0.008229841401935278,
+        "positiveMonthRate": 0.5095137420718816,
+        "averageHoldings": 9.361522198731501,
+        "benchmarkCumulativeReturn": 0.17275359097936716,
+        "benchmarkAnnualizedReturn": 0.008445261431090145,
         "benchmarkMaxDrawdown": -0.5170075122992079,
-        "excessCumulativeReturn": 4.248728688101278
+        "excessCumulativeReturn": 4.2589336966617735
       },
       "annual": [
         {
@@ -37645,12 +37667,12 @@
         },
         {
           "year": 2026,
-          "months": 47,
-          "return": 0.15029476163293487,
-          "benchmarkReturn": -0.13498066367096007,
-          "excessReturn": 0.28527542530389494,
+          "months": 48,
+          "return": 0.15350709319836042,
+          "benchmarkReturn": -0.13133538244484066,
+          "excessReturn": 0.2848424756432011,
           "maxDrawdown": -0.2566129482012891,
-          "positiveMonths": 25
+          "positiveMonths": 26
         }
       ],
       "curve": [
@@ -41433,6 +41455,10 @@
         {
           "date": "2026-12-07",
           "nav": 5.41656091292659
+        },
+        {
+          "date": "2026-12-14",
+          "nav": 5.43168728764114
         }
       ],
       "benchmarkCurve": [
@@ -45215,44 +45241,74 @@
         {
           "date": "2026-12-07",
           "nav": 1.1678322248253121
+        },
+        {
+          "date": "2026-12-14",
+          "nav": 1.1727535909793672
         }
       ],
       "sensitivity": [
         {
           "size": 10,
-          "periodCount": 945,
-          "cumulativeReturn": 4.41656091292659,
-          "grossCumulativeReturn": 12.913581938556549,
-          "annualizedReturn": 0.09335414493906202,
+          "periodCount": 946,
+          "cumulativeReturn": 4.43168728764114,
+          "grossCumulativeReturn": 12.966350812147404,
+          "annualizedReturn": 0.09341636256081443,
           "maxDrawdown": -0.4716409340325525,
-          "positiveMonthRate": 0.508994708994709,
-          "averageHoldings": 9.36084656084656
+          "positiveMonthRate": 0.5095137420718816,
+          "averageHoldings": 9.361522198731501
         },
         {
           "size": 20,
-          "periodCount": 945,
-          "cumulativeReturn": 2.614010878323952,
-          "grossCumulativeReturn": 8.286300313933623,
-          "annualizedReturn": 0.0702302980674836,
+          "periodCount": 946,
+          "cumulativeReturn": 2.6206460839364087,
+          "grossCumulativeReturn": 8.31263595749429,
+          "annualizedReturn": 0.07026042996706083,
           "maxDrawdown": -0.5143593156950921,
-          "positiveMonthRate": 0.5111111111111111,
-          "averageHoldings": 16.27830687830688
+          "positiveMonthRate": 0.5116279069767442,
+          "averageHoldings": 16.282241014799155
         },
         {
           "size": 30,
-          "periodCount": 945,
-          "cumulativeReturn": 1.681219830920086,
-          "grossCumulativeReturn": 5.891228187421471,
-          "annualizedReturn": 0.05348358327726732,
+          "periodCount": 946,
+          "cumulativeReturn": 1.7087161310751657,
+          "grossCumulativeReturn": 5.968789965070501,
+          "annualizedReturn": 0.053995440833857655,
           "maxDrawdown": -0.5277186084540799,
-          "positiveMonthRate": 0.5142857142857142,
-          "averageHoldings": 21.57037037037037
+          "positiveMonthRate": 0.514799154334038,
+          "averageHoldings": 21.57928118393235
         }
       ],
       "current": {
-        "signalDate": "2026-12-04",
-        "entryDate": "2026-12-07",
+        "signalDate": "2026-12-11",
+        "entryDate": "2026-12-14",
         "holdings": [
+          {
+            "code": "127110",
+            "name": "广核转债",
+            "signalPremium": -0.37749487,
+            "signalPrice": 135.52,
+            "signalScore": -0.37749487,
+            "entryPrice": 133.92,
+            "entryDate": "2026-12-14",
+            "weight": 0.1,
+            "currentDate": "2026-12-14",
+            "currentPrice": 133.92,
+            "currentReturn": -0.0005
+          },
+          {
+            "code": "113643",
+            "name": "风语转债",
+            "signalPremium": -0.32603331,
+            "signalPrice": 136.925,
+            "signalScore": -0.32603331,
+            "entryPrice": 137.959,
+            "entryDate": "2026-12-14",
+            "weight": 0.1,
+            "currentDate": "2026-12-14",
+            "currentPrice": 137.959,
+            "currentReturn": -0.0005
+          },
           {
             "code": "113681",
             "name": "镇洋转债",
@@ -45260,128 +45316,102 @@
             "signalPrice": 134.491,
             "signalScore": -0.15752881,
             "entryPrice": 134.491,
-            "entryDate": "2026-12-07",
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
+            "currentDate": "2026-12-14",
             "currentPrice": 134.491,
             "currentReturn": -0.0005
           },
           {
-            "code": "127110",
-            "name": "广核转债",
-            "signalPremium": 0.06442038,
-            "signalPrice": 131.649,
-            "signalScore": 0.06442038,
-            "entryPrice": 135.669,
-            "entryDate": "2026-12-07",
+            "code": "113695",
+            "name": "华辰转债",
+            "signalPremium": 0.26224922,
+            "signalPrice": 134.504,
+            "signalScore": 0.26224922,
+            "entryPrice": 132.45,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 135.52,
-            "currentReturn": -0.0015982612092667044
+            "currentDate": "2026-12-14",
+            "currentPrice": 132.45,
+            "currentReturn": -0.0005
           },
           {
             "code": "113062",
             "name": "常银转债",
-            "signalPremium": 1.55680257,
-            "signalPrice": 123.574,
-            "signalScore": 1.55680257,
-            "entryPrice": 123.331,
-            "entryDate": "2026-12-07",
+            "signalPremium": 0.95055821,
+            "signalPrice": 123.625,
+            "signalScore": 0.95055821,
+            "entryPrice": 123.673,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 123.625,
-            "currentReturn": 0.0018838288832491727
+            "currentDate": "2026-12-14",
+            "currentPrice": 123.673,
+            "currentReturn": -0.0005
           },
           {
             "code": "123243",
             "name": "严牌转债",
-            "signalPremium": 2.00441501,
-            "signalPrice": 192,
-            "signalScore": 2.00441501,
-            "entryPrice": 195.742,
-            "entryDate": "2026-12-07",
+            "signalPremium": 1.27613803,
+            "signalPrice": 191.05,
+            "signalScore": 1.27613803,
+            "entryPrice": 190.88,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 191.05,
-            "currentReturn": -0.024470328289278587
-          },
-          {
-            "code": "113056",
-            "name": "重银转债",
-            "signalPremium": 2.53678873,
-            "signalPrice": 118.44,
-            "signalScore": 2.53678873,
-            "entryPrice": 117.75,
-            "entryDate": "2026-12-07",
-            "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 118.625,
-            "currentReturn": 0.006930997876857858
-          },
-          {
-            "code": "113695",
-            "name": "华辰转债",
-            "signalPremium": 4.59591509,
-            "signalPrice": 139.503,
-            "signalScore": 4.59591509,
-            "entryPrice": 137.815,
-            "entryDate": "2026-12-07",
-            "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 134.504,
-            "currentReturn": -0.024524960998439982
+            "currentDate": "2026-12-14",
+            "currentPrice": 190.88,
+            "currentReturn": -0.0005
           },
           {
             "code": "123107",
             "name": "温氏转债",
-            "signalPremium": 4.71564119,
-            "signalPrice": 109.011,
-            "signalScore": 4.71564119,
-            "entryPrice": 109.543,
-            "entryDate": "2026-12-07",
+            "signalPremium": 1.65586564,
+            "signalPrice": 110.501,
+            "signalScore": 1.65586564,
+            "entryPrice": 110.611,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 110.501,
-            "currentReturn": 0.008245424171330062
+            "currentDate": "2026-12-14",
+            "currentPrice": 110.611,
+            "currentReturn": -0.0005
+          },
+          {
+            "code": "113056",
+            "name": "重银转债",
+            "signalPremium": 2.89016933,
+            "signalPrice": 118.625,
+            "signalScore": 2.89016933,
+            "entryPrice": 119.009,
+            "entryDate": "2026-12-14",
+            "weight": 0.1,
+            "currentDate": "2026-12-14",
+            "currentPrice": 119.009,
+            "currentReturn": -0.0005
           },
           {
             "code": "113631",
             "name": "皖天转债",
-            "signalPremium": 4.81285141,
-            "signalPrice": 121.2,
-            "signalScore": 4.81285141,
-            "entryPrice": 121.992,
-            "entryDate": "2026-12-07",
+            "signalPremium": 2.95604134,
+            "signalPrice": 123.356,
+            "signalScore": 2.95604134,
+            "entryPrice": 124.593,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 123.356,
-            "currentReturn": 0.010681061053183727
+            "currentDate": "2026-12-14",
+            "currentPrice": 124.593,
+            "currentReturn": -0.0005
           },
           {
-            "code": "127061",
-            "name": "美锦转债",
-            "signalPremium": 5.67979636,
-            "signalPrice": 83.752,
-            "signalScore": 5.67979636,
-            "entryPrice": 83.299,
-            "entryDate": "2026-12-07",
+            "code": "111000",
+            "name": "起帆转债",
+            "signalPremium": 3.91140231,
+            "signalPrice": 124.886,
+            "signalScore": 3.91140231,
+            "entryPrice": 125.62,
+            "entryDate": "2026-12-14",
             "weight": 0.1,
-            "currentDate": "2026-12-11",
-            "currentPrice": 88.699,
-            "currentReturn": 0.06432670860394468
-          },
-          {
-            "code": "128142",
-            "name": "新乳转债",
-            "signalPremium": 6.94952725,
-            "signalPrice": 109.883,
-            "signalScore": 6.94952725,
-            "entryPrice": 110.449,
-            "entryDate": "2026-12-07",
-            "weight": 0.1,
-            "currentDate": "2026-12-08",
-            "currentPrice": 110.229,
-            "currentReturn": -0.0024918695506523365
+            "currentDate": "2026-12-14",
+            "currentPrice": 125.62,
+            "currentReturn": -0.0005
           }
         ]
       },
@@ -53890,6 +53920,15 @@
           "averageSignalPremium": 3.9367601720000005,
           "grossReturn": -0.000957060733903381,
           "netReturn": -0.001957060733903381
+        },
+        {
+          "signalDate": "2026-12-04",
+          "entryDate": "2026-12-07",
+          "exitDate": "2026-12-14",
+          "holdingCount": 10,
+          "averageSignalPremium": 3.275862918,
+          "grossReturn": 0.0037926160081485417,
+          "netReturn": 0.0027926160081485417
         }
       ]
     }

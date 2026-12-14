@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-13T21:58:45.477Z",
-    "coverageEnd": "2026-12-14",
+    "generatedAt": "2026-12-14T22:03:14.721Z",
+    "coverageEnd": "2026-12-15",
     "recordDateFutureHorizonDays": 60,
     "recentTrackingLookbackDays": 60,
     "decisionRule": "T-1开盘前锁定是否参与；只使用T-2收盘及更早的公开数据，锁定后不因T-1盘中行情回改。",
@@ -34,7 +34,7 @@
       "decisionDeadline": "2026-11-20",
       "decisionTiming": "T-1_open",
       "decisionFactorCutoffDate": "2026-11-19",
-      "daysToRecordDate": -24,
+      "daysToRecordDate": -25,
       "allocationPerShareRaw": "5.5",
       "issuePriceFen": 10000,
       "targetFaceFen": 60000,
@@ -50,16 +50,16 @@
       "priceIsFinal": true,
       "factorAsOfDate": "2026-11-19",
       "backtestDisposition": "incomplete_exit_window",
-      "observedBondSessions": 0,
-      "latestBondDate": null,
-      "latestBondCloseMilliYuan": null,
-      "runningHighMilliYuan": null,
-      "currentDrawdown": null,
-      "drawdownTriggerPriceMilliYuan": null,
-      "firstLimitDate": null,
+      "observedBondSessions": 1,
+      "latestBondDate": "2026-12-14",
+      "latestBondCloseMilliYuan": 157300,
+      "runningHighMilliYuan": 157300,
+      "currentDrawdown": 0,
+      "drawdownTriggerPriceMilliYuan": 149435,
+      "firstLimitDate": "2026-12-14",
       "openConfirmDate": null,
       "drawdownTriggerDate": null,
-      "strategyBState": "awaiting_first_bar",
+      "strategyBState": "limit_tracking",
       "sourceAudit": {
         "staticFields": {
           "sourcePresence": {
@@ -107,12 +107,12 @@
           "referenceCutoff": "2026-11-19"
         },
         "bondDaily": {
-          "adoptedSource": null,
-          "barCount": 0,
+          "adoptedSource": "tencent-fqkline",
+          "barCount": 1,
           "filledDates": [],
           "crossCheck": {
-            "status": "SINGLE_SOURCE",
-            "comparedDates": 0,
+            "status": "MATCH",
+            "comparedDates": 1,
             "differences": []
           }
         },
