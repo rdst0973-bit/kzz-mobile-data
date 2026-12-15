@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-14T22:03:14.721Z",
-    "coverageEnd": "2026-12-15",
+    "generatedAt": "2026-12-15T21:57:30.653Z",
+    "coverageEnd": "2026-12-16",
     "recordDateFutureHorizonDays": 60,
     "recentTrackingLookbackDays": 60,
     "decisionRule": "T-1开盘前锁定是否参与；只使用T-2收盘及更早的公开数据，锁定后不因T-1盘中行情回改。",
@@ -34,7 +34,7 @@
       "decisionDeadline": "2026-11-20",
       "decisionTiming": "T-1_open",
       "decisionFactorCutoffDate": "2026-11-19",
-      "daysToRecordDate": -25,
+      "daysToRecordDate": -26,
       "allocationPerShareRaw": "5.5",
       "issuePriceFen": 10000,
       "targetFaceFen": 60000,
@@ -50,16 +50,16 @@
       "priceIsFinal": true,
       "factorAsOfDate": "2026-11-19",
       "backtestDisposition": "incomplete_exit_window",
-      "observedBondSessions": 1,
-      "latestBondDate": "2026-12-14",
-      "latestBondCloseMilliYuan": 157300,
-      "runningHighMilliYuan": 157300,
-      "currentDrawdown": 0,
-      "drawdownTriggerPriceMilliYuan": 149435,
+      "observedBondSessions": 2,
+      "latestBondDate": "2026-12-15",
+      "latestBondCloseMilliYuan": 163852,
+      "runningHighMilliYuan": 171980,
+      "currentDrawdown": -0.04726130945458762,
+      "drawdownTriggerPriceMilliYuan": 163381,
       "firstLimitDate": "2026-12-14",
-      "openConfirmDate": null,
+      "openConfirmDate": "2026-12-15",
       "drawdownTriggerDate": null,
-      "strategyBState": "limit_tracking",
+      "strategyBState": "opened_watching",
       "sourceAudit": {
         "staticFields": {
           "sourcePresence": {
@@ -108,11 +108,11 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 1,
+          "barCount": 2,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
-            "comparedDates": 1,
+            "comparedDates": 2,
             "differences": []
           }
         },
