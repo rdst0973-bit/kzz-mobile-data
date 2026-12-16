@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-15T21:57:30.653Z",
-    "coverageEnd": "2026-12-16",
+    "generatedAt": "2026-12-16T22:00:36.530Z",
+    "coverageEnd": "2026-12-17",
     "recordDateFutureHorizonDays": 60,
     "recentTrackingLookbackDays": 60,
     "decisionRule": "T-1开盘前锁定是否参与；只使用T-2收盘及更早的公开数据，锁定后不因T-1盘中行情回改。",
@@ -10,14 +10,225 @@
     "note": "机会层不进入历史收益汇总。T-1当天盘前给出并锁定抢权决定，T-1尾盘执行；登记日已过的记录仅供已登记或已获配账户跟踪。"
   },
   "counts": {
-    "total": 1,
-    "actionable": 0,
+    "total": 3,
+    "actionable": 2,
     "tracking": 1,
     "byPhase": {
+      "upcoming_record_date": 2,
       "listed_awaiting_d5": 1
     }
   },
   "opportunities": [
+    {
+      "bondCode": "113071",
+      "bondName": "智领转债",
+      "stockCode": "601717",
+      "stockName": "中创智领",
+      "exchange": "SH",
+      "stockBoard": "MAIN",
+      "entryYear": 2026,
+      "phase": "upcoming_record_date",
+      "actionability": "can_evaluate",
+      "recordDate": "2026-12-18",
+      "subscriptionDate": "2026-12-21",
+      "listingDate": null,
+      "decisionDeadline": "2026-12-18",
+      "decisionTiming": "T-1_open",
+      "decisionFactorCutoffDate": "2026-12-17",
+      "daysToRecordDate": 1,
+      "allocationPerShareRaw": "2.658",
+      "issuePriceFen": 10000,
+      "targetFaceFen": 60000,
+      "shares": 226,
+      "entitlementFaceFen": 60071,
+      "conditionalAllotment": true,
+      "issueScaleYi": 40.52,
+      "initialTransferPriceRaw": "16.83",
+      "rating": "AAA",
+      "referencePriceDate": "2026-12-16",
+      "referenceStockPriceFen": 1687,
+      "estimatedStockCashFen": 381262,
+      "priceIsFinal": false,
+      "factorAsOfDate": "2026-12-16",
+      "backtestDisposition": "outside_current_coverage",
+      "observedBondSessions": 0,
+      "latestBondDate": null,
+      "latestBondCloseMilliYuan": null,
+      "runningHighMilliYuan": null,
+      "currentDrawdown": null,
+      "drawdownTriggerPriceMilliYuan": null,
+      "firstLimitDate": null,
+      "openConfirmDate": null,
+      "drawdownTriggerDate": null,
+      "strategyBState": "not_listed",
+      "sourceAudit": {
+        "staticFields": {
+          "sourcePresence": {
+            "cninfo": false,
+            "eastmoney": true
+          },
+          "verificationLevel": "official_cninfo_topic_plus_eastmoney_crosscheck",
+          "pdfVerified": false,
+          "sourceLinks": {
+            "cninfoAnnouncementSearch": "https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=113071",
+            "cninfoBondDisclosureHub": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Fipo%2Fbond",
+            "eastmoneyBondDetail": "https://data.eastmoney.com/kzz/detail/113071.html"
+          },
+          "fieldSources": {
+            "bondIdentity": "eastmoney_crosscheck",
+            "stockIdentity": "eastmoney_crosscheck",
+            "recordDate": "announcement_text_resolved_source_conflict",
+            "subscriptionDate": "eastmoney_crosscheck",
+            "listingDate": "eastmoney_crosscheck",
+            "allocationPerShare": "eastmoney_crosscheck:FIRST_PER_PREPLACING"
+          },
+          "announcementRecordDate": "2026-12-18",
+          "cninfoRecordDate": null,
+          "eastmoneyRecordDate": "2026-12-18",
+          "cninfoSubscriptionDate": null,
+          "eastmoneySubscriptionDate": "2026-12-21"
+        },
+        "stockDaily": {
+          "adoptedSource": "tencent-fqkline",
+          "barCount": 18,
+          "filledDates": [
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-07",
+            "2026-12-08",
+            "2026-12-09",
+            "2026-12-10",
+            "2026-12-11",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16"
+          ],
+          "crossCheck": {
+            "status": "SINGLE_SOURCE",
+            "comparedDates": 0,
+            "differences": []
+          },
+          "referenceCutoff": "2026-12-16"
+        },
+        "bondDaily": null,
+        "fetchErrors": [
+          "stock/eastmoney: eastmoney-stock-SH-601717-2026-11-22-2026-12-16: fetch failed"
+        ]
+      }
+    },
+    {
+      "bondCode": "113713",
+      "bondName": "广酒转债",
+      "stockCode": "603043",
+      "stockName": "广州酒家",
+      "exchange": "SH",
+      "stockBoard": "MAIN",
+      "entryYear": 2026,
+      "phase": "upcoming_record_date",
+      "actionability": "can_evaluate",
+      "recordDate": "2026-12-18",
+      "subscriptionDate": "2026-12-21",
+      "listingDate": null,
+      "decisionDeadline": "2026-12-18",
+      "decisionTiming": "T-1_open",
+      "decisionFactorCutoffDate": "2026-12-17",
+      "daysToRecordDate": 1,
+      "allocationPerShareRaw": "1.368",
+      "issuePriceFen": 10000,
+      "targetFaceFen": 60000,
+      "shares": 439,
+      "entitlementFaceFen": 60055,
+      "conditionalAllotment": true,
+      "issueScaleYi": 7.73984,
+      "initialTransferPriceRaw": "15.29",
+      "rating": "AA+",
+      "referencePriceDate": "2026-12-16",
+      "referenceStockPriceFen": 1526,
+      "estimatedStockCashFen": 669914,
+      "priceIsFinal": false,
+      "factorAsOfDate": "2026-12-16",
+      "backtestDisposition": "outside_current_coverage",
+      "observedBondSessions": 0,
+      "latestBondDate": null,
+      "latestBondCloseMilliYuan": null,
+      "runningHighMilliYuan": null,
+      "currentDrawdown": null,
+      "drawdownTriggerPriceMilliYuan": null,
+      "firstLimitDate": null,
+      "openConfirmDate": null,
+      "drawdownTriggerDate": null,
+      "strategyBState": "not_listed",
+      "sourceAudit": {
+        "staticFields": {
+          "sourcePresence": {
+            "cninfo": false,
+            "eastmoney": true
+          },
+          "verificationLevel": "official_cninfo_topic_plus_eastmoney_crosscheck",
+          "pdfVerified": false,
+          "sourceLinks": {
+            "cninfoAnnouncementSearch": "https://www.cninfo.com.cn/new/fulltextSearch?notautosubmit=&keyWord=113713",
+            "cninfoBondDisclosureHub": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Fipo%2Fbond",
+            "eastmoneyBondDetail": "https://data.eastmoney.com/kzz/detail/113713.html"
+          },
+          "fieldSources": {
+            "bondIdentity": "eastmoney_crosscheck",
+            "stockIdentity": "eastmoney_crosscheck",
+            "recordDate": "announcement_text_resolved_source_conflict",
+            "subscriptionDate": "eastmoney_crosscheck",
+            "listingDate": "eastmoney_crosscheck",
+            "allocationPerShare": "eastmoney_crosscheck:FIRST_PER_PREPLACING"
+          },
+          "announcementRecordDate": "2026-12-18",
+          "cninfoRecordDate": null,
+          "eastmoneyRecordDate": "2026-12-18",
+          "cninfoSubscriptionDate": null,
+          "eastmoneySubscriptionDate": "2026-12-21"
+        },
+        "stockDaily": {
+          "adoptedSource": "tencent-fqkline",
+          "barCount": 18,
+          "filledDates": [
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-07",
+            "2026-12-08",
+            "2026-12-09",
+            "2026-12-10",
+            "2026-12-11",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16"
+          ],
+          "crossCheck": {
+            "status": "SINGLE_SOURCE",
+            "comparedDates": 0,
+            "differences": []
+          },
+          "referenceCutoff": "2026-12-16"
+        },
+        "bondDaily": null,
+        "fetchErrors": [
+          "stock/eastmoney: eastmoney-stock-SH-603043-2026-11-22-2026-12-16: fetch failed"
+        ]
+      }
+    },
     {
       "bondCode": "113712",
       "bondName": "圣晖转债",
@@ -34,7 +245,7 @@
       "decisionDeadline": "2026-11-20",
       "decisionTiming": "T-1_open",
       "decisionFactorCutoffDate": "2026-11-19",
-      "daysToRecordDate": -26,
+      "daysToRecordDate": -27,
       "allocationPerShareRaw": "5.5",
       "issuePriceFen": 10000,
       "targetFaceFen": 60000,
@@ -50,16 +261,16 @@
       "priceIsFinal": true,
       "factorAsOfDate": "2026-11-19",
       "backtestDisposition": "incomplete_exit_window",
-      "observedBondSessions": 2,
-      "latestBondDate": "2026-12-15",
-      "latestBondCloseMilliYuan": 163852,
-      "runningHighMilliYuan": 171980,
-      "currentDrawdown": -0.04726130945458762,
-      "drawdownTriggerPriceMilliYuan": 163381,
+      "observedBondSessions": 3,
+      "latestBondDate": "2026-12-16",
+      "latestBondCloseMilliYuan": 158319,
+      "runningHighMilliYuan": 177000,
+      "currentDrawdown": -0.10554237288135604,
+      "drawdownTriggerPriceMilliYuan": 168150,
       "firstLimitDate": "2026-12-14",
       "openConfirmDate": "2026-12-15",
-      "drawdownTriggerDate": null,
-      "strategyBState": "opened_watching",
+      "drawdownTriggerDate": "2026-12-16",
+      "strategyBState": "drawdown_triggered",
       "sourceAudit": {
         "staticFields": {
           "sourcePresence": {
@@ -108,11 +319,11 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 2,
+          "barCount": 3,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
-            "comparedDates": 2,
+            "comparedDates": 3,
             "differences": []
           }
         },

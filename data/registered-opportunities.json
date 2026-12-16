@@ -1,13 +1,13 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-15T21:58:51.389Z",
-    "coverageEnd": "2026-12-16",
-    "sourceAsOfDate": "2026-12-16",
+    "generatedAt": "2026-12-16T22:03:30.630Z",
+    "coverageEnd": "2026-12-17",
+    "sourceAsOfDate": "2026-12-17",
     "source": "ambush.json/livePipeline.beforeIssueAnnouncement minus opportunities.json issued projects",
     "note": "注册已生效、尚待最终发行公告的可转债项目。发行参数补齐后由 opportunities.json 接管展示。"
   },
-  "count": 9,
+  "count": 7,
   "opportunities": [
     {
       "stockCode": "001282",
@@ -27,10 +27,10 @@
       "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004028",
       "registrationDisclosure": null,
       "recentTrend": {
-        "asOfDate": "2026-12-15",
-        "latestPriceFen": 1686,
-        "return5": 0.05838041,
-        "return20": 0.03119266,
+        "asOfDate": "2026-12-16",
+        "latestPriceFen": 1715,
+        "return5": 0.07590966,
+        "return20": -0.00406504,
         "aboveMa5": true,
         "points": [
           {
@@ -60,13 +60,17 @@
           {
             "date": "2026-12-15",
             "closeFen": 1686
+          },
+          {
+            "date": "2026-12-16",
+            "closeFen": 1715
           }
         ],
-        "sourceName": "腾讯证券日K",
+        "sourceName": "东方财富日K（备用）",
         "basis": "registration_to_latest",
         "startDate": "2026-12-07",
         "startPriceFen": 1453,
-        "periodReturn": 0.16436464,
+        "periodReturn": 0.18439227,
         "entryAssessment": {
           "windowStatus": "entry_passed",
           "entryDate": "2026-12-08",
@@ -115,123 +119,6 @@
       }
     },
     {
-      "stockCode": "601717",
-      "stockName": "中创智领",
-      "exchange": "SH",
-      "board": "沪市主板",
-      "auditId": "1001231",
-      "statusCode": "50",
-      "stageLabel": "注册生效",
-      "stageDate": "2026-12-02",
-      "acceptedDate": "2026-06-18",
-      "proposedScaleYi": 43.5,
-      "registered": true,
-      "paused": false,
-      "terminal": false,
-      "sourceName": "上交所再融资审核项目动态",
-      "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001231&bussinesType=6",
-      "registrationDisclosure": null,
-      "recentTrend": {
-        "asOfDate": "2026-12-15",
-        "latestPriceFen": 1694,
-        "return5": 0.07351077,
-        "return20": 0.06073889,
-        "aboveMa5": true,
-        "points": [
-          {
-            "date": "2026-12-02",
-            "closeFen": 1556
-          },
-          {
-            "date": "2026-12-03",
-            "closeFen": 1558
-          },
-          {
-            "date": "2026-12-04",
-            "closeFen": 1553
-          },
-          {
-            "date": "2026-12-07",
-            "closeFen": 1563
-          },
-          {
-            "date": "2026-12-08",
-            "closeFen": 1578
-          },
-          {
-            "date": "2026-12-09",
-            "closeFen": 1602
-          },
-          {
-            "date": "2026-12-10",
-            "closeFen": 1648
-          },
-          {
-            "date": "2026-12-11",
-            "closeFen": 1648
-          },
-          {
-            "date": "2026-12-14",
-            "closeFen": 1694
-          },
-          {
-            "date": "2026-12-15",
-            "closeFen": 1694
-          }
-        ],
-        "sourceName": "腾讯证券日K",
-        "basis": "registration_to_latest",
-        "startDate": "2026-12-02",
-        "startPriceFen": 1556,
-        "periodReturn": 0.08868895,
-        "entryAssessment": {
-          "windowStatus": "entry_passed",
-          "entryDate": "2026-12-03",
-          "entryPriceFen": 1565,
-          "factorDate": "2026-12-02",
-          "referencePriceFen": null,
-          "referencePriceDate": null,
-          "priceBasis": "actual_open",
-          "momentum20": 0.003870967741935516,
-          "volatility20": 0.19777449887408538,
-          "marketReturn10": 0.02317403,
-          "status": "participate",
-          "selected": true,
-          "budgetFen": 500000,
-          "targetBudgetFen": 500000,
-          "targetShares": 319,
-          "initialShares": 400,
-          "excessShares": 81,
-          "initialCashFen": 626000,
-          "temporaryCashRatio": 1.252,
-          "reasons": []
-        }
-      },
-      "recentTrendError": null,
-      "entryAssessment": {
-        "windowStatus": "entry_passed",
-        "entryDate": "2026-12-03",
-        "entryPriceFen": 1565,
-        "factorDate": "2026-12-02",
-        "referencePriceFen": null,
-        "referencePriceDate": null,
-        "priceBasis": "actual_open",
-        "momentum20": 0.003870967741935516,
-        "volatility20": 0.19777449887408538,
-        "marketReturn10": 0.02317403,
-        "status": "participate",
-        "selected": true,
-        "budgetFen": 500000,
-        "targetBudgetFen": 500000,
-        "targetShares": 319,
-        "initialShares": 400,
-        "excessShares": 81,
-        "initialCashFen": 626000,
-        "temporaryCashRatio": 1.252,
-        "reasons": []
-      }
-    },
-    {
       "stockCode": "301279",
       "stockName": "金道科技",
       "exchange": "SZ",
@@ -249,10 +136,10 @@
       "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004385",
       "registrationDisclosure": null,
       "recentTrend": {
-        "asOfDate": "2026-12-15",
-        "latestPriceFen": 2556,
-        "return5": 0.0356564,
-        "return20": 0.24682927,
+        "asOfDate": "2026-12-16",
+        "latestPriceFen": 2543,
+        "return5": 0.04693289,
+        "return20": 0.23386705,
         "aboveMa5": true,
         "points": [
           {
@@ -318,13 +205,17 @@
           {
             "date": "2026-12-15",
             "closeFen": 2556
+          },
+          {
+            "date": "2026-12-16",
+            "closeFen": 2543
           }
         ],
-        "sourceName": "腾讯证券日K",
+        "sourceName": "东方财富日K（备用）",
         "basis": "registration_to_latest",
         "startDate": "2026-11-24",
         "startPriceFen": 2150,
-        "periodReturn": 0.18883721,
+        "periodReturn": 0.1827907,
         "entryAssessment": {
           "windowStatus": "entry_passed",
           "entryDate": "2026-11-25",
@@ -394,10 +285,10 @@
       "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001331&bussinesType=6",
       "registrationDisclosure": null,
       "recentTrend": {
-        "asOfDate": "2026-12-15",
-        "latestPriceFen": 9871,
-        "return5": -0.06391655,
-        "return20": 0.13212524,
+        "asOfDate": "2026-12-16",
+        "latestPriceFen": 9620,
+        "return5": -0.075,
+        "return20": 0.0447437,
         "aboveMa5": false,
         "points": [
           {
@@ -495,13 +386,17 @@
           {
             "date": "2026-12-15",
             "closeFen": 9871
+          },
+          {
+            "date": "2026-12-16",
+            "closeFen": 9620
           }
         ],
-        "sourceName": "腾讯证券日K",
+        "sourceName": "东方财富日K（备用）",
         "basis": "registration_to_latest",
         "startDate": "2026-11-12",
         "startPriceFen": 8159,
-        "periodReturn": 0.20982964,
+        "periodReturn": 0.17906606,
         "entryAssessment": {
           "windowStatus": "entry_passed",
           "entryDate": "2026-11-13",
@@ -554,202 +449,6 @@
       }
     },
     {
-      "stockCode": "603043",
-      "stockName": "广州酒家",
-      "exchange": "SH",
-      "board": "沪市主板",
-      "auditId": "1001284",
-      "statusCode": "50",
-      "stageLabel": "注册生效",
-      "stageDate": "2026-11-05",
-      "acceptedDate": "2026-07-30",
-      "proposedScaleYi": 10,
-      "registered": true,
-      "paused": false,
-      "terminal": false,
-      "sourceName": "上交所再融资审核项目动态",
-      "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001284&bussinesType=6",
-      "registrationDisclosure": {
-        "publishedDate": "2026-11-06",
-        "publishedSession": "after_close",
-        "officialAnnouncementDate": "2026-11-07",
-        "sourceName": "广州酒家注册批复公告（中财网转载）",
-        "sourceUrl": "https://cfi.net.cn/p20261106001048.html",
-        "note": "11月6日收盘后公开，交易所公告日期为11月7日；首个可交易日为11月9日。"
-      },
-      "recentTrend": {
-        "asOfDate": "2026-12-15",
-        "latestPriceFen": 1541,
-        "return5": 0.01649077,
-        "return20": 0.02256138,
-        "aboveMa5": true,
-        "points": [
-          {
-            "date": "2026-11-06",
-            "closeFen": 1533
-          },
-          {
-            "date": "2026-11-09",
-            "closeFen": 1522
-          },
-          {
-            "date": "2026-11-10",
-            "closeFen": 1535
-          },
-          {
-            "date": "2026-11-11",
-            "closeFen": 1502
-          },
-          {
-            "date": "2026-11-12",
-            "closeFen": 1477
-          },
-          {
-            "date": "2026-11-13",
-            "closeFen": 1486
-          },
-          {
-            "date": "2026-11-16",
-            "closeFen": 1509
-          },
-          {
-            "date": "2026-11-17",
-            "closeFen": 1507
-          },
-          {
-            "date": "2026-11-18",
-            "closeFen": 1488
-          },
-          {
-            "date": "2026-11-19",
-            "closeFen": 1487
-          },
-          {
-            "date": "2026-11-20",
-            "closeFen": 1439
-          },
-          {
-            "date": "2026-11-23",
-            "closeFen": 1450
-          },
-          {
-            "date": "2026-11-24",
-            "closeFen": 1455
-          },
-          {
-            "date": "2026-11-25",
-            "closeFen": 1450
-          },
-          {
-            "date": "2026-11-26",
-            "closeFen": 1418
-          },
-          {
-            "date": "2026-11-27",
-            "closeFen": 1428
-          },
-          {
-            "date": "2026-11-30",
-            "closeFen": 1455
-          },
-          {
-            "date": "2026-12-01",
-            "closeFen": 1476
-          },
-          {
-            "date": "2026-12-02",
-            "closeFen": 1458
-          },
-          {
-            "date": "2026-12-03",
-            "closeFen": 1462
-          },
-          {
-            "date": "2026-12-04",
-            "closeFen": 1445
-          },
-          {
-            "date": "2026-12-07",
-            "closeFen": 1498
-          },
-          {
-            "date": "2026-12-08",
-            "closeFen": 1516
-          },
-          {
-            "date": "2026-12-09",
-            "closeFen": 1498
-          },
-          {
-            "date": "2026-12-10",
-            "closeFen": 1524
-          },
-          {
-            "date": "2026-12-11",
-            "closeFen": 1545
-          },
-          {
-            "date": "2026-12-14",
-            "closeFen": 1560
-          },
-          {
-            "date": "2026-12-15",
-            "closeFen": 1541
-          }
-        ],
-        "sourceName": "腾讯证券日K",
-        "basis": "registration_to_latest",
-        "startDate": "2026-11-06",
-        "startPriceFen": 1548,
-        "periodReturn": 0.00521853,
-        "entryAssessment": {
-          "windowStatus": "entry_passed",
-          "entryDate": "2026-11-09",
-          "entryPriceFen": 1548,
-          "factorDate": "2026-11-06",
-          "referencePriceFen": null,
-          "referencePriceDate": null,
-          "priceBasis": "actual_open",
-          "momentum20": 0.1465968586387436,
-          "volatility20": 0.26301231024207955,
-          "marketReturn10": -0.01243505,
-          "status": "participate",
-          "selected": true,
-          "budgetFen": 250000,
-          "targetBudgetFen": 250000,
-          "targetShares": 161,
-          "initialShares": 200,
-          "excessShares": 39,
-          "initialCashFen": 309600,
-          "temporaryCashRatio": 1.2384,
-          "reasons": []
-        }
-      },
-      "recentTrendError": null,
-      "entryAssessment": {
-        "windowStatus": "entry_passed",
-        "entryDate": "2026-11-09",
-        "entryPriceFen": 1548,
-        "factorDate": "2026-11-06",
-        "referencePriceFen": null,
-        "referencePriceDate": null,
-        "priceBasis": "actual_open",
-        "momentum20": 0.1465968586387436,
-        "volatility20": 0.26301231024207955,
-        "marketReturn10": -0.01243505,
-        "status": "participate",
-        "selected": true,
-        "budgetFen": 250000,
-        "targetBudgetFen": 250000,
-        "targetShares": 161,
-        "initialShares": 200,
-        "excessShares": 39,
-        "initialCashFen": 309600,
-        "temporaryCashRatio": 1.2384,
-        "reasons": []
-      }
-    },
-    {
       "stockCode": "603061",
       "stockName": "金海通",
       "exchange": "SH",
@@ -767,10 +466,10 @@
       "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001258&bussinesType=6",
       "registrationDisclosure": null,
       "recentTrend": {
-        "asOfDate": "2026-12-15",
-        "latestPriceFen": 23917,
-        "return5": 0.04359019,
-        "return20": 0.11122985,
+        "asOfDate": "2026-12-16",
+        "latestPriceFen": 23335,
+        "return5": 0.00620931,
+        "return20": 0.08539932,
         "aboveMa5": true,
         "points": [
           {
@@ -888,13 +587,17 @@
           {
             "date": "2026-12-15",
             "closeFen": 23917
+          },
+          {
+            "date": "2026-12-16",
+            "closeFen": 23335
           }
         ],
-        "sourceName": "腾讯证券日K",
+        "sourceName": "东方财富日K（备用）",
         "basis": "registration_to_latest",
         "startDate": "2026-11-05",
         "startPriceFen": 24550,
-        "periodReturn": -0.02578411,
+        "periodReturn": -0.04949084,
         "entryAssessment": {
           "windowStatus": "entry_passed",
           "entryDate": "2026-11-06",
@@ -964,10 +667,10 @@
       "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004373",
       "registrationDisclosure": null,
       "recentTrend": {
-        "asOfDate": "2026-12-15",
-        "latestPriceFen": 4650,
-        "return5": 0.00867679,
-        "return20": -0.02495282,
+        "asOfDate": "2026-12-16",
+        "latestPriceFen": 4687,
+        "return5": 0.03056288,
+        "return20": -0.0040374,
         "aboveMa5": true,
         "points": [
           {
@@ -1117,13 +820,17 @@
           {
             "date": "2026-12-15",
             "closeFen": 4650
+          },
+          {
+            "date": "2026-12-16",
+            "closeFen": 4687
           }
         ],
-        "sourceName": "腾讯证券日K",
+        "sourceName": "东方财富日K（备用）",
         "basis": "registration_to_latest",
         "startDate": "2026-10-26",
         "startPriceFen": 5017,
-        "periodReturn": -0.07315129,
+        "periodReturn": -0.06577636,
         "entryAssessment": {
           "windowStatus": "entry_passed",
           "entryDate": "2026-10-26",
@@ -1193,11 +900,11 @@
       "sourceUrl": "https://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1000985&bussinesType=6",
       "registrationDisclosure": null,
       "recentTrend": {
-        "asOfDate": "2026-12-15",
-        "latestPriceFen": 405,
-        "return5": -0.00735294,
-        "return20": -0.07322654,
-        "aboveMa5": true,
+        "asOfDate": "2026-12-16",
+        "latestPriceFen": 389,
+        "return5": -0.03233831,
+        "return20": -0.10983982,
+        "aboveMa5": false,
         "points": [
           {
             "date": "2026-08-20",
@@ -1510,13 +1217,17 @@
           {
             "date": "2026-12-15",
             "closeFen": 405
+          },
+          {
+            "date": "2026-12-16",
+            "closeFen": 389
           }
         ],
-        "sourceName": "腾讯证券日K",
+        "sourceName": "东方财富日K（备用）",
         "basis": "registration_to_latest",
         "startDate": "2026-08-20",
         "startPriceFen": 396,
-        "periodReturn": 0.02272727,
+        "periodReturn": -0.01767677,
         "entryAssessment": {
           "windowStatus": "entry_passed",
           "entryDate": "2026-08-21",
@@ -1582,10 +1293,10 @@
       "sourceUrl": "https://www.szse.cn/listing/projectdynamic/refinance/detail/index.html?id=1004139",
       "registrationDisclosure": null,
       "recentTrend": {
-        "asOfDate": "2026-12-15",
-        "latestPriceFen": 3758,
-        "return5": 0.04215197,
-        "return20": -0.08631169,
+        "asOfDate": "2026-12-16",
+        "latestPriceFen": 3927,
+        "return5": 0.11976048,
+        "return20": -0.0301309,
         "aboveMa5": true,
         "points": [
           {
@@ -1935,13 +1646,17 @@
           {
             "date": "2026-12-15",
             "closeFen": 3758
+          },
+          {
+            "date": "2026-12-16",
+            "closeFen": 3927
           }
         ],
-        "sourceName": "腾讯证券日K",
+        "sourceName": "东方财富日K（备用）",
         "basis": "registration_to_latest",
         "startDate": "2026-08-07",
         "startPriceFen": 5015,
-        "periodReturn": -0.25064806,
+        "periodReturn": -0.21694915,
         "entryAssessment": {
           "windowStatus": "entry_passed",
           "entryDate": "2026-08-10",

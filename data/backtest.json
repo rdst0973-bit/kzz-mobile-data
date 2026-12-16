@@ -1,9 +1,9 @@
 {
   "metadata": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-15T21:57:30.653Z",
+    "generatedAt": "2026-12-16T22:00:36.530Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-12-16",
+    "coverageEnd": "2026-12-17",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -65,9 +65,9 @@
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-15T21:57:30.653Z",
+    "generatedAt": "2026-12-16T22:00:36.530Z",
     "coverageStart": "2016-01-01",
-    "coverageEnd": "2026-12-16",
+    "coverageEnd": "2026-12-17",
     "inclusionBasis": "recordDate",
     "currency": "CNY",
     "currencyUnit": "fen",
@@ -729,9 +729,9 @@
     }
   ],
   "funnel": {
-    "sourceUnionAllYears": 1068,
+    "sourceUnionAllYears": 1070,
     "cninfoRowsAllYears": 992,
-    "eastmoneyRowsAllYears": 1068,
+    "eastmoneyRowsAllYears": 1070,
     "migratedAliasesRemoved": 5,
     "inScopeCandidates": 984,
     "staticFieldsReady": 984,
@@ -60203,11 +60203,10 @@
             "comparedDates": 0,
             "differences": []
           },
-          "secondarySkippedReason": null
+          "secondarySkippedReason": "eastmoney historical K-line does not retain delisted bond; delistDate=2026-12-23"
         },
         "fetchErrors": [
-          "stock/eastmoney: historical cache miss during current-year update: eastmoney-stock-SZ-300196-2020-12-12-2020-12-30",
-          "bond/eastmoney: historical cache miss during current-year update: eastmoney-bond-SZ-123091-2021-01-15-2021-02-19"
+          "stock/eastmoney: historical cache miss during current-year update: eastmoney-stock-SZ-300196-2020-12-12-2020-12-30"
         ]
       }
     },
@@ -60333,11 +60332,9 @@
             "comparedDates": 0,
             "differences": []
           },
-          "secondarySkippedReason": null
+          "secondarySkippedReason": "eastmoney historical K-line does not retain delisted bond; delistDate=2026-12-24"
         },
-        "fetchErrors": [
-          "bond/eastmoney: historical cache miss during current-year update: eastmoney-bond-SZ-123092-2021-01-15-2021-02-19"
-        ]
+        "fetchErrors": []
       }
     },
     {
@@ -136116,7 +136113,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 22,
+          "barCount": 23,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136243,7 +136240,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 24,
+          "barCount": 25,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136370,7 +136367,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 23,
+          "barCount": 24,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
@@ -136497,7 +136494,7 @@
         },
         "bondDaily": {
           "adoptedSource": "tencent-fqkline",
-          "barCount": 9,
+          "barCount": 10,
           "filledDates": [],
           "crossCheck": {
             "status": "MATCH",
